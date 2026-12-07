@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "gbc.sa.warehouse.app-mergeDebugResources-48:/values-ldrtl-v17/values-ldrtl-v17.xml",
+            "map": [
+                {
+                    "source": "/Users/brijalbhanderi/.gradle/caches/8.11.1/transforms/e50ae117c96bd3b624cf5b9e184d1a0e/transformed/material-1.14.0/res/values-ldrtl-v17/values-ldrtl-v17.xml",
+                    "from": {
+                        "startLines": "2,3",
+                        "startColumns": "4,4",
+                        "startOffsets": "55,191",
+                        "endColumns": "135,140",
+                        "endOffsets": "186,327"
+                    }
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,303 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:ns1="urn:oasis:names:tc:xliff:document:1.2" xmlns:ns2="http://schemas.android.com/tools">
+    <plurals name="mtrl_badge_content_description">
+    <item quantity="zero">%d إشعار جديد</item>
+    <item quantity="one">إشعار جديد واحد (%d)</item>
+    <item quantity="two">إشعاران جديدان (%d)</item>
+    <item quantity="few">%d إشعارات جديدة</item>
+    <item quantity="many">%d إشعارًا جديدًا</item>
+    <item quantity="other">%d إشعار جديد</item>
+  </plurals>
+    <string msgid="5976598919945601918" name="abc_action_bar_home_description">"التوجه إلى المنزل"</string>
+    <string msgid="8388173803310557296" name="abc_action_bar_up_description">"التنقل إلى أعلى"</string>
+    <string msgid="3937310113216875497" name="abc_action_menu_overflow_description">"خيارات أكثر"</string>
+    <string msgid="4692188335987374352" name="abc_action_mode_done">"تم"</string>
+    <string msgid="1189761859438369441" name="abc_activity_chooser_view_see_all">"عرض الكل"</string>
+    <string msgid="2165779757652331008" name="abc_activitychooserview_choose_application">"اختيار تطبيق"</string>
+    <string msgid="4215997306490295099" name="abc_capital_off">"إيقاف"</string>
+    <string msgid="884982626291842264" name="abc_capital_on">"مفعّلة"</string>
+    <string msgid="8833365367933412986" name="abc_menu_alt_shortcut_label">"Alt+"</string>
+    <string msgid="2223301931652355242" name="abc_menu_ctrl_shortcut_label">"Ctrl+"</string>
+    <string msgid="838001238306846836" name="abc_menu_delete_shortcut_label">"حذف"</string>
+    <string msgid="7986526966204849475" name="abc_menu_enter_shortcut_label">"enter"</string>
+    <string msgid="375214403600139847" name="abc_menu_function_shortcut_label">"Function+"</string>
+    <string msgid="4192209724446364286" name="abc_menu_meta_shortcut_label">"Meta+"</string>
+    <string msgid="4741552369836443843" name="abc_menu_shift_shortcut_label">"Shift+"</string>
+    <string msgid="5473865519181928982" name="abc_menu_space_shortcut_label">"فضاء"</string>
+    <string msgid="6180552449598693998" name="abc_menu_sym_shortcut_label">"Sym+"</string>
+    <string msgid="5520303668377388990" name="abc_prepend_shortcut_label">"القائمة+"</string>
+    <string msgid="7208076849092622260" name="abc_search_hint">"بحث…"</string>
+    <string msgid="3741173234950517107" name="abc_searchview_description_clear">"محو طلب البحث"</string>
+    <string msgid="693312494995508443" name="abc_searchview_description_query">"طلب بحث"</string>
+    <string msgid="3417662926640357176" name="abc_searchview_description_search">"البحث"</string>
+    <string msgid="1486535517437947103" name="abc_searchview_description_submit">"إرسال طلب البحث"</string>
+    <string msgid="2293578557972875415" name="abc_searchview_description_voice">"بحث صوتي"</string>
+    <string msgid="8875138169939072951" name="abc_shareactionprovider_share_with">"مشاركة مع"</string>
+    <string msgid="9055268688411532828" name="abc_shareactionprovider_share_with_application">"مشاركة مع <ns1:g id="APPLICATION_NAME">%s</ns1:g>"</string>
+    <string msgid="1656852541809559762" name="abc_toolbar_collapse_description">"تصغير"</string>
+    <string name="active_forklifts_count">الرافعات النشطة (%1$d)</string>
+    <string name="alert">تنبيه</string>
+    <string name="api_fail">فشل الاتصال بالخادم!</string>
+    <string name="app_name">المستودع</string>
+    <string name="apply">تطبيق</string>
+    <string name="attempted_issuance_details">تفاصيل محاولة الصرف</string>
+    <string name="back_to_forklift_fleet">العودة إلى أسطول الرافعات</string>
+    <string name="blank_response">استجابة فارغة!</string>
+    <string name="bottomsheet_action_collapse">تصغير</string>
+    <string name="bottomsheet_action_collapse_description">تصغير البطاقة السفلية</string>
+    <string name="bottomsheet_action_expand">توسيع</string>
+    <string name="bottomsheet_action_expand_description">توسيع البطاقة السفلية</string>
+    <string name="bottomsheet_action_expand_halfway">توسيع البطاقة السفلية</string>
+    <string name="bottomsheet_action_half_expand_description">توسيع البطاقة السفلية بشكل نصفي</string>
+    <string name="bottomsheet_drag_handle_content_description">مقبض السحب</string>
+    <string name="bottomsheet_state_collapsed">مصغَّرة</string>
+    <string name="bottomsheet_state_expanded">مُوسَّعة</string>
+    <string name="bottomsheet_state_half_expanded">مُوسَّعة نصفيًا</string>
+    <string name="btn_post">✓ ترحيل</string>
+    <string name="btn_reprint">⟳ إعادة طباعة</string>
+    <string msgid="881409763997275156" name="call_notification_answer_action">"ردّ"</string>
+    <string msgid="8793775615905189152" name="call_notification_answer_video_action">"فيديو"</string>
+    <string msgid="3229508546291798546" name="call_notification_decline_action">"رفض"</string>
+    <string msgid="2659457946726154263" name="call_notification_hang_up_action">"قطع الاتصال"</string>
+    <string msgid="6107532579223922871" name="call_notification_incoming_text">"مكالمة واردة"</string>
+    <string msgid="8623827134497363134" name="call_notification_ongoing_text">"مكالمة جارية"</string>
+    <string msgid="59049573811482460" name="call_notification_screening_text">"يتم فحص المكالمة الواردة"</string>
+    <string name="camera_permission_required">مطلوب إذن الكاميرا لالتقاط صورة عداد الساعات</string>
+    <string name="cancel">إلغاء</string>
+    <string name="capture_photo_label">التقاط صورة لقراءة عداد الساعات</string>
+    <string name="change">تغيير</string>
+    <string name="character_counter_content_description">تمّ إدخال %1$d حرف من إجمالي %2$d.</string>
+    <string name="character_counter_overflowed_content_description">تجاوز عدد الأحرف المسموح به %1$d من %2$d.</string>
+    <string name="character_counter_pattern">%2$d/%1$d</string>
+    <string name="chassis_format">الهيكل: %1$s</string>
+    <string name="choose_language">اختر اللغة</string>
+    <string name="choose_language_desc">يرجى تحديد لغتك المفضلة</string>
+    <string name="clear_text_end_icon_content_description">محو النص</string>
+    <string name="col_description">الوصف</string>
+    <string name="col_item">الصنف</string>
+    <string name="col_new_order">طلب جديد</string>
+    <string name="col_total">الإجمالي</string>
+    <string name="col_van_stock">مخزون الشاحنة</string>
+    <string name="common_google_play_services_unknown_issue">‏لدى %1$s مشكلة في خدمات Google Play. يُرجى إعادة المحاولة.</string>
+    <string name="confirm">تأكيد</string>
+    <string name="confirm_post_load">هل أنت متأكد من ترحيل التحميل؟</string>
+    <string name="continue_as_forklift">المتابعة كسائق رافعة</string>
+    <string name="continue_as_shopkeeper">المتابعة كأمين مستودع</string>
+    <string name="continue_to_login">المتابعة لتسجيل الدخول</string>
+    <string name="credit_format">الرصيد: %1$s</string>
+    <string name="current_attempted">الحالي (المحاول)</string>
+    <string name="current_hour_meter_reading">قراءة عداد ساعات الرافعة الحالية</string>
+    <string name="current_odometer_label">العداد الحالي:</string>
+    <string name="current_recorded">الحالي (المسجل)</string>
+    <string name="cylinder">أسطوانة</string>
+    <string name="default_active_forklifts">الرافعات النشطة (0)</string>
+    <string name="default_app_version">Production : v.201126</string>
+    <string name="default_storage_loc">موقع التخزين: 1101</string>
+    <string name="diesel">ديزل</string>
+    <string name="dont_print">عدم الطباعة</string>
+    <string name="editing_disabled">تم تعطيل التعديل</string>
+    <string name="editing_enabled">تم تمكين التعديل</string>
+    <string name="editing_item_format">تعديل: %1$s</string>
+    <string name="elapsed_hours_format">+%1$s ساعة</string>
+    <string name="enter_cylinders_issued">عدد الأسطوانات المصروفة (وحدات)</string>
+    <string name="enter_diesel_quantity">أدخل كمية الديزل (لتر)</string>
+    <string name="enter_sales_office_id">أدخل معرّف مكتب المبيعات</string>
+    <string name="error_a11y_label">خطأ: غير صالح</string>
+    <string name="error_enter_current_odometer">يرجى إدخال العداد الحالي</string>
+    <string name="error_enter_hour_meter">يرجى إدخال قراءة عداد الساعات الحالية</string>
+    <string name="error_enter_password">أدخل كلمة المرور</string>
+    <string name="error_enter_quantity">يرجى إدخال الكمية</string>
+    <string name="error_enter_sales_office">أدخل مكتب المبيعات</string>
+    <string name="error_enter_sap_user_id">أدخل اسم مستخدم SAP</string>
+    <string name="error_icon_content_description">خطأ</string>
+    <string name="error_login_credentials">فشل تسجيل الدخول. يرجى التحقق من بيانات المستخدم!</string>
+    <string name="error_no_route">لم يتم العثور على مسار. يرجى التحقق من معرّف مكتب المبيعات!</string>
+    <string name="error_number_only_no_decimal">أرقام فقط، لا يسمح بالفواصل العشرية</string>
+    <string name="error_odometer_greater_prev">يجب أن يكون العداد الحالي أكبر من العداد السابق</string>
+    <string name="error_odometer_max_limit">لا يمكنك إدخال أكثر من 1000 كم</string>
+    <string name="error_opening_camera">خطأ في فتح الكاميرا: %1$s</string>
+    <string name="error_quantity_greater_zero">يجب أن تكون الكمية أكبر من الصفر</string>
+    <string name="error_reading_exceed_max">لا يمكن أن تتجاوز القراءة %1$d ساعة (الحد الأقصى المسموح به +6 ساعات)</string>
+    <string name="error_reading_less_than_base">لا يمكن أن تكون القراءة أقل من القراءة السابقة (%1$d ساعة)</string>
+    <string name="exposed_dropdown_menu_content_description">عرض القائمة المنسدلة</string>
+    <string name="failed_to_load_forklifts">فشل في تحميل الرافعات الشوكية</string>
+    <string name="failed_to_submit_issuance">فشل في إرسال الصرف</string>
+    <string name="forklift_fleet">أسطول الرافعات الشوكية</string>
+    <string name="fuel_issued">الوقود المصروف</string>
+    <string name="fuel_meter_issuance">صرف الوقود وقراءة العداد</string>
+    <string name="grand_total">الإجمالي الكلي</string>
+    <string name="hello_blank_fragment">مرحبا</string>
+    <string name="hint_enter_odometer">أدخل قراءة العداد</string>
+    <string name="hint_hour_meter">أدخل ساعات المحرك الحالية (مثال: 10)</string>
+    <string name="hint_password">••••••••</string>
+    <string name="hint_quantity_cylinder">مثال: 1, 2, 3...</string>
+    <string name="hint_quantity_diesel">مثال: 10.0, 20.0...</string>
+    <string name="hint_sap_user_id">WH ADMIN 01</string>
+    <string name="hint_search_forklift">البحث عن رقم الرافعة أو الطراز أو الهيكل...</string>
+    <string name="hint_search_salesman">البحث عن المندوب أو المركبة...</string>
+    <string name="hour_meter_reading">قراءة عداد الساعات</string>
+    <string name="hours">ساعات</string>
+    <string name="hours_value_format">%1$s ساعة</string>
+    <string name="icon_content_description">رمز مربع الحوار</string>
+    <string name="issuance_failed">فشل الصرف</string>
+    <string name="issuance_failed_desc">فشل إرسال الصرف إلى نظام SAP. يرجى مراجعة التفاصيل والمحاولة مرة أخرى.</string>
+    <string name="issuance_submitted_success">تم إرسال الصرف بنجاح!</string>
+    <string name="issuance_success_desc">تم تسجيل صرف الوقود وقراءة العداد</string>
+    <string name="issuance_successful">تم الصرف بنجاح!</string>
+    <string name="issuance_summary">ملخص الصرف</string>
+    <string name="item_view_role_description">علامة تبويب</string>
+    <string name="language_arabic">العربية (Arabic)</string>
+    <string name="language_changed_toast">تم تغيير اللغة بنجاح</string>
+    <string name="language_english">English (الإنجليزية)</string>
+    <string name="last_hours_badge">السابق: %1$d ساعة</string>
+    <string name="last_odometer_label">العداد السابق:</string>
+    <string name="liters">لتر</string>
+    <string name="load_order">أمر التحميل</string>
+    <string name="load_post_success">تم ترحيل التحميل بنجاح!</string>
+    <string name="loading">جارٍ التحميل</string>
+    <string name="login_button">تسجيل الدخول إلى المستودع</string>
+    <string name="login_failed">فشل تسجيل الدخول</string>
+    <string name="login_success">تم تسجيل الدخول بنجاح</string>
+    <string name="m3_loading_indicator_content_description">جارٍ التحميل</string>
+    <string name="m3_overflow_linear_layout_button_content_description">القائمة الكاملة</string>
+    <string name="m3_overflow_linear_layout_button_tooltip_text">خيارات إضافية</string>
+    <string name="material_clock_toggle_content_description">يُرجى اختيار صباحًا أو مساءً.</string>
+    <string name="material_hour_24h_suffix">%1$s ساعة</string>
+    <string name="material_hour_selection">تحديد الساعة</string>
+    <string name="material_hour_suffix">الساعة %1$s</string>
+    <string name="material_minute_selection">تحديد الدقائق</string>
+    <string name="material_minute_suffix">%1$s دقيقة</string>
+    <string name="material_slider_range_end">نهاية النطاق</string>
+    <string name="material_slider_range_start">بداية النطاق</string>
+    <string name="material_slider_value">القيمة</string>
+    <string name="material_timepicker_am">صباحًا</string>
+    <string name="material_timepicker_clock_mode_description">يُرجى التبديل إلى وضع الساعة لإدخال الوقت.</string>
+    <string name="material_timepicker_clock_mode_tooltip">التبديل إلى وضع \"الساعة\"</string>
+    <string name="material_timepicker_hour">الساعة</string>
+    <string name="material_timepicker_hour_error">الساعة: بين 1 و12</string>
+    <string name="material_timepicker_hour_error_24h">الساعة: بين 0 و23</string>
+    <string name="material_timepicker_minute">دقيقة</string>
+    <string name="material_timepicker_minute_error">الدقيقة: بين 0 و59</string>
+    <string name="material_timepicker_pm">مساءً</string>
+    <string name="material_timepicker_select_time">اختيار الوقت</string>
+    <string name="material_timepicker_text_input_mode_description">يُرجى التبديل إلى وضع إدخال النص لإدخال الوقت.</string>
+    <string name="material_timepicker_text_input_mode_tooltip">التبديل إلى وضع \"إدخال النص\"</string>
+    <string name="meter_photo_attached">تم إرفاق صورة العداد</string>
+    <string name="meter_reading_hint_default">يجب أن تكون مساوية أو أكبر من القراءة السابقة</string>
+    <string name="meter_reading_range_hint">يجب أن تكون القراءة بين %1$d و %2$d ساعة (الحد الأقصى المسموح به +6 ساعات)</string>
+    <string name="mtrl_badge_numberless_content_description">إشعار جديد</string>
+    <string name="mtrl_button_collapsed_content_description">مصغَّرة</string>
+    <string name="mtrl_button_expanded_content_description">موسَّعة</string>
+    <string name="mtrl_button_overflow_icon_content_description">القائمة الكاملة</string>
+    <string name="mtrl_button_snackbar_close_content_description">إغلاق</string>
+    <string name="mtrl_checkbox_state_description_checked">تم وضع علامة في المربّع</string>
+    <string name="mtrl_checkbox_state_description_indeterminate">يجوز أنه تم وضع علامة في المربّع</string>
+    <string name="mtrl_checkbox_state_description_unchecked">لم يتم وضع علامة في المربّع</string>
+    <string name="mtrl_chip_close_icon_content_description">إزالة %1$s</string>
+    <string name="mtrl_exceed_max_badge_number_content_description" ns2:ignore="PluralsCandidate">يبلغ عدد الإشعارات الجديدة أكثر من %1$d.</string>
+    <string name="mtrl_picker_a11y_next_month">التغيير إلى الشهر التالي</string>
+    <string name="mtrl_picker_a11y_prev_month">التغيير إلى الشهر السابق</string>
+    <string name="mtrl_picker_announce_current_range_selection">اختيار تاريخ البدء: %1$s – اختيار تاريخ الانتهاء: %2$s</string>
+    <string name="mtrl_picker_announce_current_selection">الاختيار الحالي: %1$s</string>
+    <string name="mtrl_picker_announce_current_selection_none">بلا</string>
+    <string name="mtrl_picker_cancel">إلغاء</string>
+    <string name="mtrl_picker_confirm">حسنًا</string>
+    <string name="mtrl_picker_date_header_selected">%1$s</string>
+    <string name="mtrl_picker_date_header_title">يُرجى اختيار تاريخ.</string>
+    <string name="mtrl_picker_date_header_unselected">التاريخ المحدَّد</string>
+    <string name="mtrl_picker_day_of_week_column_header">%1$s</string>
+    <string name="mtrl_picker_end_date_description">تاريخ الانتهاء: %1$s</string>
+    <string name="mtrl_picker_invalid_format">التنسيق غير صالح</string>
+    <string name="mtrl_picker_invalid_format_example">مثال: %1$s</string>
+    <string name="mtrl_picker_invalid_format_use">استخدام: %1$s</string>
+    <string name="mtrl_picker_invalid_range">النطاق غير صالح</string>
+    <string name="mtrl_picker_navigate_to_current_year_description">الانتقال إلى السنة الحالية %1$d</string>
+    <string name="mtrl_picker_navigate_to_year_description">التنقل إلى العام %1$d</string>
+    <string name="mtrl_picker_next_month_tooltip">الشهر التالي</string>
+    <string name="mtrl_picker_out_of_range">خارج النطاق: %1$s</string>
+    <string name="mtrl_picker_pane_title_calendar_view">عرض التقويم</string>
+    <string name="mtrl_picker_pane_title_year_view">عرض السنة</string>
+    <string name="mtrl_picker_prev_month_tooltip">الشهر السابق</string>
+    <string name="mtrl_picker_range_header_only_end_selected">تاريخ البدء – %1$s</string>
+    <string name="mtrl_picker_range_header_only_start_selected">%1$s – تاريخ الانتهاء</string>
+    <string name="mtrl_picker_range_header_selected">%1$s – %2$s</string>
+    <string name="mtrl_picker_range_header_title">يُرجى اختيار نطاق زمني.</string>
+    <string name="mtrl_picker_range_header_unselected">تاريخ البدء - تاريخ الانتهاء</string>
+    <string name="mtrl_picker_save">حفظ</string>
+    <string name="mtrl_picker_start_date_description">تاريخ البدء: %1$s</string>
+    <string name="mtrl_picker_text_input_date_hint">التاريخ</string>
+    <string name="mtrl_picker_text_input_date_range_end_hint">تاريخ الانتهاء</string>
+    <string name="mtrl_picker_text_input_date_range_start_hint">تاريخ البدء</string>
+    <string name="mtrl_picker_text_input_day_abbr">ي</string>
+    <string name="mtrl_picker_text_input_month_abbr">ش</string>
+    <string name="mtrl_picker_text_input_year_abbr">س</string>
+    <string name="mtrl_picker_today_description">اليوم %1$s</string>
+    <string name="mtrl_picker_toggle_to_calendar_input_mode">التبديل إلى وضع \"الإدخال في التقويم\"</string>
+    <string name="mtrl_picker_toggle_to_calendar_input_mode_tooltip">التبديل إلى \"تقويم Google\"</string>
+    <string name="mtrl_picker_toggle_to_day_selection">التبديل إلى عرض \"تقويم Google\"</string>
+    <string name="mtrl_picker_toggle_to_text_input_mode">التبديل إلى وضع \"إدخال النص\"</string>
+    <string name="mtrl_picker_toggle_to_text_input_mode_tooltip">التبديل إلى وضع إدخال النص</string>
+    <string name="mtrl_picker_toggle_to_year_selection">التبديل إلى العرض حسب السنة</string>
+    <string name="mtrl_timepicker_cancel">إلغاء</string>
+    <string name="mtrl_timepicker_confirm">حسنًا</string>
+    <string name="network_error_retry">خطأ في الشبكة. يرجى المحاولة مرة أخرى.</string>
+    <string name="network_not_available">الشبكة غير متوفرة. يرجى التحقق من اتصالك!</string>
+    <string name="no">لا</string>
+    <string name="no_forklifts_retrieved">لم يتم العثور على رافعات شوكية</string>
+    <string name="no_load_found_alert">لم يتم العثور على تحميل!</string>
+    <string name="no_load_found_desc">لا يوجد أمر تحميل مخصص لهذا المندوب لمسار اليوم.</string>
+    <string name="no_load_found_title">لم يتم العثور على تحميل</string>
+    <string name="ok">موافق</string>
+    <string name="ok_got_it">حسناً، فهمت</string>
+    <string name="order_number_format">الطلب #%1$s</string>
+    <string name="password_toggle_content_description">عرض كلمة المرور</string>
+    <string name="photo_proof_desc">إثبات صورة لشاشة العداد الحالية</string>
+    <string name="physical_gauge_verified">تم التحقق من العداد الفعلي</string>
+    <string name="plate_chassis_format">اللوحة: %1$s • الهيكل: %2$s</string>
+    <string name="plate_format">اللوحة: %1$s</string>
+    <string name="please_wait">يرجى الانتظار ...</string>
+    <string name="previous">السابق</string>
+    <string name="print">طباعة</string>
+    <string name="quantity_in_liters">الكمية باللتر</string>
+    <string name="quantity_in_units">الكمية بالوحدات</string>
+    <string name="quantity_value_format">%1$s %2$s</string>
+    <string name="retake">إعادة الالتقاط</string>
+    <string name="role_forklift">سائق الرافعة</string>
+    <string name="role_forklift_desc">التعامل مع حركة المنصات وتحميل المركبات ومجموعات التخزين المؤقت</string>
+    <string name="role_shopkeeper">أمين المستودع</string>
+    <string name="role_shopkeeper_desc">إدارة الطلبات والمسارات ومخصصات المخزون وملخصات التسليم</string>
+    <string name="route_summary">ملخص المسار</string>
+    <string name="sales_office_label">مكتب المبيعات</string>
+    <string name="sap_password_label">كلمة مرور SAP</string>
+    <string name="sap_user_id_label">اسم مستخدم SAP</string>
+    <string msgid="6264217191555673260" name="search_menu_title">"البحث"</string>
+    <string name="searchview_clear_text_content_description">محو النص</string>
+    <string name="searchview_navigation_content_description">رجوع</string>
+    <string name="select_fuel_type">اختر نوع الوقود</string>
+    <string name="select_role_subtitle">اختر ملفك الشخصي للمتابعة مع عمليات المستودع</string>
+    <string name="select_role_title">اختر دورك</string>
+    <string name="side_sheet_accessibility_pane_title">ورقة جانبية</string>
+    <string name="sign_in_to_continue">سجل الدخول إلى حسابك للمتابعة</string>
+    <string name="sign_out_desc">سيتم إعادتك إلى شاشة تسجيل الدخول. سيتم فقدان أي تغييرات غير محفوظة.</string>
+    <string name="sign_out_title">تسجيل الخروج؟</string>
+    <string name="signin_forklift_subtitle">سجل الدخول إلى حساب سائق الرافعة للمتابعة</string>
+    <string name="signin_shopkeeper_subtitle">سجل الدخول إلى حساب أمين المستودع للمتابعة</string>
+    <string name="something_went_wrong">حدث خطأ ما</string>
+    <string name="splash_tagline">نقي · موثوق · مُسلَّم</string>
+    <string msgid="6277540029070332960" name="status_bar_notification_info_overflow">"999+"</string>
+    <string name="storage_location">موقع التخزين</string>
+    <string name="storage_location_prefix">موقع التخزين: %1$s</string>
+    <string name="store">المتجر</string>
+    <string name="submit_issuance">إرسال الصرف</string>
+    <string name="tap_to_capture_photo">انقر لالتقاط صورة عداد الساعات</string>
+    <string name="total_carton">إجمالي الكرتون</string>
+    <string name="total_shrink">إجمالي الشيرينك</string>
+    <string name="transaction_summary">ملخص المعاملة</string>
+    <string name="try_again">إعادة المحاولة</string>
+    <string name="units">وحدات</string>
+    <string name="vehicle_format">🚚 %1$s</string>
+    <string name="vehicle_no_label">رقم المركبة:</string>
+    <string name="welcome_back">مرحباً بعودتك</string>
+    <string name="yes">نعم</string>
+    <string name="yes_sign_out">نعم، تسجيل الخروج</string>
+</resources>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+<!--    &lt;!&ndash; Fragment container — fills all space above bottom nav &ndash;&gt;-->
+    <FrameLayout
+        android:id="@+id/frame_full"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+         />
+
+<!--    &lt;!&ndash; Bottom Navigation &ndash;&gt;-->
+<!--    <com.google.android.material.bottomnavigation.BottomNavigationView-->
+<!--        android:id="@+id/bottom_nav"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_alignParentBottom="true"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:background="@color/white"-->
+<!--        app:itemIconTint="@drawable/bottom_nav_icon_tint"-->
+<!--        app:itemTextColor="@drawable/bottom_nav_icon_tint"-->
+<!--        app:menu="@menu/bottom_nav_menu"-->
+<!--        app:itemActiveIndicatorStyle="@style/NoIndicator"-->
+<!--        app:labelVisibilityMode="labeled"-->
+<!--        />-->
+
+</RelativeLayout>

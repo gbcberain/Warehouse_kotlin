@@ -1,0 +1,78 @@
+[
+    {
+        "merged": "gbc.sa.warehouse.app-mergeDebugResources-49:/layout/activity_main.xml",
+        "source": "gbc.sa.warehouse.app-main-52:/layout/activity_main.xml"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-mergeDebugResources-49:/layout/fragment_forklift_list.xml",
+        "source": "gbc.sa.warehouse.app-main-52:/layout/fragment_forklift_list.xml"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-mergeDebugResources-49:/layout/activity_login.xml",
+        "source": "gbc.sa.warehouse.app-main-52:/layout/activity_login.xml"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-mergeDebugResources-49:/layout/fragment_issuance_success.xml",
+        "source": "gbc.sa.warehouse.app-main-52:/layout/fragment_issuance_success.xml"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-mergeDebugResources-49:/layout/sign_out.xml",
+        "source": "gbc.sa.warehouse.app-main-52:/layout/sign_out.xml"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-mergeDebugResources-49:/layout/fragment_home.xml",
+        "source": "gbc.sa.warehouse.app-main-52:/layout/fragment_home.xml"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-mergeDebugResources-49:/layout/activity_forklift.xml",
+        "source": "gbc.sa.warehouse.app-main-52:/layout/activity_forklift.xml"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-mergeDebugResources-49:/layout/dialog_doprint.xml",
+        "source": "gbc.sa.warehouse.app-main-52:/layout/dialog_doprint.xml"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-mergeDebugResources-49:/layout/row_forklift_item.xml",
+        "source": "gbc.sa.warehouse.app-main-52:/layout/row_forklift_item.xml"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-mergeDebugResources-49:/layout/activity_select_role.xml",
+        "source": "gbc.sa.warehouse.app-main-52:/layout/activity_select_role.xml"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-mergeDebugResources-49:/layout/fragment_forklift_issuance.xml",
+        "source": "gbc.sa.warehouse.app-main-52:/layout/fragment_forklift_issuance.xml"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-mergeDebugResources-49:/layout/row_route_summery.xml",
+        "source": "gbc.sa.warehouse.app-main-52:/layout/row_route_summery.xml"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-mergeDebugResources-49:/layout/odometer_popup.xml",
+        "source": "gbc.sa.warehouse.app-main-52:/layout/odometer_popup.xml"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-mergeDebugResources-49:/layout/row_load_order.xml",
+        "source": "gbc.sa.warehouse.app-main-52:/layout/row_load_order.xml"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-mergeDebugResources-49:/layout/custom_progress.xml",
+        "source": "gbc.sa.warehouse.app-main-52:/layout/custom_progress.xml"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-mergeDebugResources-49:/layout/dialog_choose_language.xml",
+        "source": "gbc.sa.warehouse.app-main-52:/layout/dialog_choose_language.xml"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-mergeDebugResources-49:/layout/no_load_found.xml",
+        "source": "gbc.sa.warehouse.app-main-52:/layout/no_load_found.xml"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-mergeDebugResources-49:/layout/activity_splash.xml",
+        "source": "gbc.sa.warehouse.app-main-52:/layout/activity_splash.xml"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-mergeDebugResources-49:/layout/fragment_load_order.xml",
+        "source": "gbc.sa.warehouse.app-main-52:/layout/fragment_load_order.xml"
+    }
+]

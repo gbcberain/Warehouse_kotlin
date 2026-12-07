@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/_72sdp"
+    android:background="@color/white"
+    android:id="@+id/lin_main"
+    android:orientation="horizontal">
+
+    <!-- ITEM CODE -->
+    <gbc.sa.warehouse.helper.CustomTextViewMedium
+        android:id="@+id/tv_item_code"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1.2"
+        android:background="@drawable/bg_table_cell"
+        android:gravity="center"
+        android:padding="@dimen/_4sdp"
+        android:text="14000000"
+        android:textColor="@color/primary"
+        android:textSize="@dimen/_11sdp"
+        android:textStyle="bold" />
+
+    <!-- DESCRIPTION -->
+    <gbc.sa.warehouse.helper.CustomTextView
+        android:id="@+id/tvDescription"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="2"
+        android:background="@drawable/bg_table_cell"
+        android:gravity="center_vertical"
+        android:padding="@dimen/_8sdp"
+        android:text="Berain 48×200ml\nCarton"
+        android:textColor="@color/text_primary"
+        android:textSize="@dimen/_11sdp" />
+
+    <!-- VAN STOCK -->
+    <gbc.sa.warehouse.helper.CustomTextViewMedium
+        android:id="@+id/tvVanStock"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:background="@drawable/bg_table_cell"
+        android:gravity="center"
+        android:text="33"
+        android:textColor="@color/text_primary"
+        android:textSize="@dimen/_11sdp" />
+
+    <!-- NEW ORDER -->
+    <gbc.sa.warehouse.helper.CustomTextViewMedium
+        android:id="@+id/tvNewOrder"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:background="@drawable/bg_table_cell"
+        android:gravity="center"
+        android:inputType="number"
+        android:text="21"
+        android:textColor="@color/text_primary"
+        android:textSize="@dimen/_11sdp" />
+
+    <!-- TOTAL -->
+    <gbc.sa.warehouse.helper.CustomTextViewBold
+        android:id="@+id/tvTotal"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="0.8"
+        android:background="@drawable/bg_table_cell"
+        android:gravity="center"
+        android:text="54"
+        android:textColor="#16A34A"
+        android:textSize="@dimen/_12sdp"
+        android:textStyle="bold" />
+
+</LinearLayout>

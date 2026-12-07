@@ -1,0 +1,336 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    android:fillViewport="true"
+    android:clipToPadding="false"
+    android:orientation="vertical"
+    tools:context=".SelectRoleActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_marginBottom="@dimen/_30sdp">
+
+        <RelativeLayout
+            android:id="@+id/rel_logo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@color/primary">
+
+            <View
+                android:layout_width="@dimen/_150sdp"
+                android:layout_height="@dimen/_150sdp"
+                android:layout_alignParentTop="true"
+                android:layout_alignParentEnd="true"
+                android:layout_marginTop="@dimen/_minus50sdp"
+                android:layout_marginEnd="@dimen/_minus50sdp"
+                android:background="@drawable/circle_purple" />
+
+            <View
+                android:layout_width="@dimen/_100sdp"
+                android:layout_height="@dimen/_100sdp"
+                android:layout_alignBottom="@id/lin_logo"
+                android:layout_marginStart="@dimen/_minus30sdp"
+                android:layout_marginEnd="@dimen/_40sdp"
+                android:layout_marginBottom="@dimen/_minus30sdp"
+                android:layout_toStartOf="@id/lin_logo"
+                android:background="@drawable/circle_purple" />
+
+            <LinearLayout
+                android:id="@+id/lin_logo"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerHorizontal="true"
+                android:background="@android:color/transparent"
+                android:gravity="center"
+                android:orientation="vertical"
+                android:paddingVertical="@dimen/_40sdp">
+
+                <androidx.cardview.widget.CardView
+                    android:layout_width="@dimen/_70sdp"
+                    android:layout_height="@dimen/_70sdp"
+                    android:layout_gravity="center_horizontal"
+                    app:cardBackgroundColor="@color/white"
+                    android:layout_marginTop="@dimen/_4sdp"
+                    app:cardCornerRadius="@dimen/_15sdp">
+
+                    <ImageView
+                        android:id="@+id/imgLogo"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:layout_gravity="center"
+                        android:layout_margin="@dimen/_10sdp"
+                        android:scaleType="fitCenter"
+                        android:src="@drawable/app_logo" />
+
+                </androidx.cardview.widget.CardView>
+
+                <gbc.sa.warehouse.helper.CustomTextViewBold
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/_10sdp"
+                    android:text="@string/app_name"
+                    android:fontFamily="@font/nunito_semi_bold"
+                    android:textColor="@color/white"
+                    android:textSize="@dimen/_18sdp" />
+            </LinearLayout>
+        </RelativeLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingHorizontal="@dimen/_18sdp"
+            android:paddingTop="@dimen/_14sdp"
+            android:paddingBottom="@dimen/_20sdp"
+            android:translationY="20dp">
+
+            <gbc.sa.warehouse.helper.CustomTextViewBold
+                style="@style/black_20"
+                android:fontFamily="@font/nunito_extra_bold"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/select_role_title" />
+
+            <gbc.sa.warehouse.helper.CustomTextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/_4sdp"
+                android:fontFamily="@font/nunito_medium"
+                android:layout_marginBottom="@dimen/_18sdp"
+                android:text="@string/select_role_subtitle"
+                android:textColor="@color/text_secondary"
+                android:textSize="@dimen/_12sdp" />
+
+            <!-- Shopkeeper Card -->
+            <LinearLayout
+                android:id="@+id/card_shopkeeper"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_role_card_selected"
+                android:clickable="true"
+                android:focusable="true"
+                android:foreground="?attr/selectableItemBackground"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:padding="@dimen/_14sdp">
+
+                <androidx.cardview.widget.CardView
+                    android:id="@+id/icon_card_shopkeeper"
+                    android:layout_width="@dimen/_44sdp"
+                    android:layout_height="@dimen/_44sdp"
+                    app:cardBackgroundColor="@color/chip_purple_bg"
+                    app:cardCornerRadius="@dimen/_12sdp"
+                    app:cardElevation="0dp">
+
+                    <ImageView
+                        android:id="@+id/iv_icon_shopkeeper"
+                        android:layout_width="@dimen/_22sdp"
+                        android:layout_height="@dimen/_22sdp"
+                        android:layout_gravity="center"
+                        android:src="@drawable/ic_shopkeeper"
+                        app:tint="@color/primary" />
+
+                </androidx.cardview.widget.CardView>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/_12sdp"
+                    android:layout_marginEnd="@dimen/_8sdp"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal">
+
+                        <gbc.sa.warehouse.helper.CustomTextViewBold
+                            android:id="@+id/tv_title_shopkeeper"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/nunito_extra_bold"
+                            android:text="@string/role_shopkeeper"
+                            android:textColor="@color/text_primary"
+                            android:textSize="@dimen/_14sdp" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="@dimen/_6sdp"
+                            android:background="@drawable/bg_badge_purple"
+                            android:fontFamily="@font/nunito_semi_bold"
+                            android:paddingHorizontal="@dimen/_6sdp"
+                            android:paddingVertical="@dimen/_2sdp"
+                            android:text="@string/store"
+                            android:textColor="@color/primary"
+                            android:textSize="@dimen/_8sdp" />
+
+                    </LinearLayout>
+
+                    <gbc.sa.warehouse.helper.CustomTextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/_3sdp"
+                        android:fontFamily="@font/nunito_medium"
+                        android:text="@string/role_shopkeeper_desc"
+                        android:textColor="@color/text_secondary"
+                        android:textSize="@dimen/_10sdp" />
+
+                </LinearLayout>
+
+                <ImageView
+                    android:id="@+id/iv_radio_shopkeeper"
+                    android:layout_width="@dimen/_20sdp"
+                    android:layout_height="@dimen/_20sdp"
+                    android:src="@drawable/ic_radio_checked" />
+
+            </LinearLayout>
+
+            <!-- Forklift Card -->
+            <LinearLayout
+                android:id="@+id/card_forklift"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/_12sdp"
+                android:background="@drawable/bg_role_card_unselected"
+                android:clickable="true"
+                android:focusable="true"
+                android:foreground="?attr/selectableItemBackground"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:padding="@dimen/_14sdp">
+
+                <androidx.cardview.widget.CardView
+                    android:id="@+id/icon_card_forklift"
+                    android:layout_width="@dimen/_44sdp"
+                    android:layout_height="@dimen/_44sdp"
+                    app:cardBackgroundColor="@color/chip_teal_bg"
+                    app:cardCornerRadius="@dimen/_12sdp"
+                    app:cardElevation="0dp">
+
+                    <ImageView
+                        android:id="@+id/iv_icon_forklift"
+                        android:layout_width="@dimen/_22sdp"
+                        android:layout_height="@dimen/_22sdp"
+                        android:layout_gravity="center"
+                        android:src="@drawable/ic_forklift"
+                        app:tint="@color/primary" />
+
+                </androidx.cardview.widget.CardView>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/_12sdp"
+                    android:layout_marginEnd="@dimen/_8sdp"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal">
+
+                        <gbc.sa.warehouse.helper.CustomTextViewBold
+                            android:id="@+id/tv_title_forklift"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/nunito_extra_bold"
+                            android:text="@string/role_forklift"
+                            android:textColor="@color/text_primary"
+                            android:textSize="@dimen/_14sdp" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="@dimen/_6sdp"
+                            android:background="@drawable/bg_badge_teal"
+                            android:fontFamily="@font/nunito_semi_bold"
+                            android:paddingHorizontal="@dimen/_6sdp"
+                            android:paddingVertical="@dimen/_2sdp"
+                            android:text="@string/loading"
+                            android:textColor="#007A73"
+                            android:textSize="@dimen/_8sdp" />
+
+                    </LinearLayout>
+
+                    <gbc.sa.warehouse.helper.CustomTextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/_3sdp"
+                        android:fontFamily="@font/nunito_medium"
+                        android:text="@string/role_forklift_desc"
+                        android:textColor="@color/text_secondary"
+                        android:textSize="@dimen/_10sdp" />
+
+                </LinearLayout>
+
+                <ImageView
+                    android:id="@+id/iv_radio_forklift"
+                    android:layout_width="@dimen/_20sdp"
+                    android:layout_height="@dimen/_20sdp"
+                    android:src="@drawable/ic_radio_unchecked" />
+
+            </LinearLayout>
+
+            <!-- Continue Button -->
+            <gbc.sa.warehouse.helper.CustomButton
+                android:id="@+id/btn_continue"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/_50sdp"
+                android:layout_marginTop="@dimen/_24sdp"
+                android:background="@drawable/button_bg"
+                android:elevation="10dp"
+                android:translationZ="6dp"
+                android:fontFamily="@font/nunito_bold"
+                android:text="@string/continue_as_shopkeeper"
+                android:textColor="@color/white"
+                android:textSize="@dimen/_15sdp"
+                android:textAllCaps="false"
+                android:textStyle="bold" />
+
+            <!-- App info divider -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/_24sdp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <View
+                    android:layout_width="0dp"
+                    android:layout_height="1dp"
+                    android:layout_weight="1"
+                    android:background="@color/divider" />
+
+                <gbc.sa.warehouse.helper.CustomTextView
+                    android:id="@+id/tv_app_info"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginHorizontal="@dimen/_10sdp"
+                    android:text="@string/default_app_version"
+                    android:fontFamily="@font/nunito_semi_bold"
+                    android:textColor="@color/text_hint"
+                    android:textSize="@dimen/_10sdp" />
+
+                <View
+                    android:layout_width="0dp"
+                    android:layout_height="1dp"
+                    android:layout_weight="1"
+                    android:background="@color/divider" />
+            </LinearLayout>
+
+        </LinearLayout>
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

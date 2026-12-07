@@ -1,0 +1,105 @@
+{
+  "project_info": {
+    "project_number": "1031583762013",
+    "project_id": "berain-pre-seller",
+    "storage_bucket": "berain-pre-seller.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1031583762013:android:b48c54000eca4f702bafb4",
+        "android_client_info": {
+          "package_name": "gbc.sa.dsd"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDAxmcKBiZEJo9XKp_xf9RjHbnvqJxHAw8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1031583762013:android:343d979be03f6dfa2bafb4",
+        "android_client_info": {
+          "package_name": "gbc.sa.preseller"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDAxmcKBiZEJo9XKp_xf9RjHbnvqJxHAw8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1031583762013:android:4fc36d42ed91f5af2bafb4",
+        "android_client_info": {
+          "package_name": "gbc.sa.supervisor"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDAxmcKBiZEJo9XKp_xf9RjHbnvqJxHAw8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1031583762013:android:2b5e90246ca366252bafb4",
+        "android_client_info": {
+          "package_name": "gbc.sa.vansales"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDAxmcKBiZEJo9XKp_xf9RjHbnvqJxHAw8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1031583762013:android:346abc6ad3e07cfe2bafb4",
+        "android_client_info": {
+          "package_name": "gbc.sa.warehouse"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDAxmcKBiZEJo9XKp_xf9RjHbnvqJxHAw8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

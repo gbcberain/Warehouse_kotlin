@@ -1,0 +1,466 @@
+[
+    {
+        "merged": "gbc.sa.warehouse.app-debug-50:/drawable_bg_badge_purple.xml.flat",
+        "source": "gbc.sa.warehouse.app-main-52:/drawable/bg_badge_purple.xml"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-debug-50:/drawable_progress_ring_gradient.xml.flat",
+        "source": "gbc.sa.warehouse.app-main-52:/drawable/progress_ring_gradient.xml"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-debug-50:/drawable_button_bg.xml.flat",
+        "source": "gbc.sa.warehouse.app-main-52:/drawable/button_bg.xml"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-debug-50:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "gbc.sa.warehouse.app-main-52:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-debug-50:/drawable_ic_fail_circle.xml.flat",
+        "source": "gbc.sa.warehouse.app-main-52:/drawable/ic_fail_circle.xml"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-debug-50:/drawable_ic_radio_unchecked.xml.flat",
+        "source": "gbc.sa.warehouse.app-main-52:/drawable/ic_radio_unchecked.xml"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-debug-50:/drawable_ic_visibility.xml.flat",
+        "source": "gbc.sa.warehouse.app-main-52:/drawable/ic_visibility.xml"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-debug-50:/drawable_bg_primary_button.xml.flat",
+        "source": "gbc.sa.warehouse.app-main-52:/drawable/bg_primary_button.xml"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-debug-50:/mipmap-mdpi_ic_launcher_round.webp.flat",
+        "source": "gbc.sa.warehouse.app-main-52:/mipmap-mdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-debug-50:/drawable_ic_person.xml.flat",
+        "source": "gbc.sa.warehouse.app-main-52:/drawable/ic_person.xml"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-debug-50:/xml_data_extraction_rules.xml.flat",
+        "source": "gbc.sa.warehouse.app-main-52:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-debug-50:/xml_backup_rules.xml.flat",
+        "source": "gbc.sa.warehouse.app-main-52:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-debug-50:/drawable_bg_table_cell.xml.flat",
+        "source": "gbc.sa.warehouse.app-main-52:/drawable/bg_table_cell.xml"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-debug-50:/mipmap-mdpi_ic_launcher_foreground.webp.flat",
+        "source": "gbc.sa.warehouse.app-main-52:/mipmap-mdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-debug-50:/drawable_ic_logout.png.flat",
+        "source": "gbc.sa.warehouse.app-main-52:/drawable/ic_logout.png"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-debug-50:/layout_fragment_forklift_list.xml.flat",
+        "source": "gbc.sa.warehouse.app-main-52:/layout/fragment_forklift_list.xml"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-debug-50:/drawable_bg_chip_teal.xml.flat",
+        "source": "gbc.sa.warehouse.app-main-52:/drawable/bg_chip_teal.xml"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-debug-50:/layout_fragment_forklift_issuance.xml.flat",
+        "source": "gbc.sa.warehouse.app-main-52:/layout/fragment_forklift_issuance.xml"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-debug-50:/drawable_icon_bg_orange.xml.flat",
+        "source": "gbc.sa.warehouse.app-main-52:/drawable/icon_bg_orange.xml"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-debug-50:/drawable_ic_search.xml.flat",
+        "source": "gbc.sa.warehouse.app-main-52:/drawable/ic_search.xml"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-debug-50:/drawable_ic_reports.xml.flat",
+        "source": "gbc.sa.warehouse.app-main-52:/drawable/ic_reports.xml"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-debug-50:/layout_no_load_found.xml.flat",
+        "source": "gbc.sa.warehouse.app-main-52:/layout/no_load_found.xml"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-debug-50:/drawable_bg_role_card_selected.xml.flat",
+        "source": "gbc.sa.warehouse.app-main-52:/drawable/bg_role_card_selected.xml"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-debug-50:/drawable_bg_chip_default.xml.flat",
+        "source": "gbc.sa.warehouse.app-main-52:/drawable/bg_chip_default.xml"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-debug-50:/drawable_back_arrow.xml.flat",
+        "source": "gbc.sa.warehouse.app-main-52:/drawable/back_arrow.xml"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-debug-50:/mipmap-hdpi_ic_launcher_round.webp.flat",
+        "source": "gbc.sa.warehouse.app-main-52:/mipmap-hdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-debug-50:/layout_custom_progress.xml.flat",
+        "source": "gbc.sa.warehouse.app-main-52:/layout/custom_progress.xml"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-debug-50:/layout_dialog_doprint.xml.flat",
+        "source": "gbc.sa.warehouse.app-main-52:/layout/dialog_doprint.xml"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-debug-50:/font_nunito_bold.ttf.flat",
+        "source": "gbc.sa.warehouse.app-main-52:/font/nunito_bold.ttf"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-debug-50:/drawable_ic_forklift.xml.flat",
+        "source": "gbc.sa.warehouse.app-main-52:/drawable/ic_forklift.xml"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-debug-50:/drawable_ic_delivered.xml.flat",
+        "source": "gbc.sa.warehouse.app-main-52:/drawable/ic_delivered.xml"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-debug-50:/drawable_ic_orders.xml.flat",
+        "source": "gbc.sa.warehouse.app-main-52:/drawable/ic_orders.xml"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-debug-50:/drawable_ic_pending.xml.flat",
+        "source": "gbc.sa.warehouse.app-main-52:/drawable/ic_pending.xml"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-debug-50:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "gbc.sa.warehouse.app-main-52:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-debug-50:/drawable_app_logo.png.flat",
+        "source": "gbc.sa.warehouse.app-main-52:/drawable/app_logo.png"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-debug-50:/drawable_ic_success_circle.xml.flat",
+        "source": "gbc.sa.warehouse.app-main-52:/drawable/ic_success_circle.xml"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-debug-50:/drawable_bg_loader_track.xml.flat",
+        "source": "gbc.sa.warehouse.app-main-52:/drawable/bg_loader_track.xml"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-debug-50:/drawable_ic_radio_checked.xml.flat",
+        "source": "gbc.sa.warehouse.app-main-52:/drawable/ic_radio_checked.xml"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-debug-50:/mipmap-xxhdpi_ic_launcher_round.webp.flat",
+        "source": "gbc.sa.warehouse.app-main-52:/mipmap-xxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-debug-50:/drawable_bg_splash_gradient.xml.flat",
+        "source": "gbc.sa.warehouse.app-main-52:/drawable/bg_splash_gradient.xml"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-debug-50:/drawable_profile_avatar_bg.xml.flat",
+        "source": "gbc.sa.warehouse.app-main-52:/drawable/profile_avatar_bg.xml"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-debug-50:/drawable_bg_signout_btn.xml.flat",
+        "source": "gbc.sa.warehouse.app-main-52:/drawable/bg_signout_btn.xml"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-debug-50:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "gbc.sa.warehouse.app-main-52:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-debug-50:/mipmap-xxxhdpi_ic_launcher_foreground.webp.flat",
+        "source": "gbc.sa.warehouse.app-main-52:/mipmap-xxxhdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-debug-50:/drawable_ic_home.xml.flat",
+        "source": "gbc.sa.warehouse.app-main-52:/drawable/ic_home.xml"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-debug-50:/layout_activity_login.xml.flat",
+        "source": "gbc.sa.warehouse.app-main-52:/layout/activity_login.xml"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-debug-50:/layout_activity_main.xml.flat",
+        "source": "gbc.sa.warehouse.app-main-52:/layout/activity_main.xml"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-debug-50:/drawable_ic_settings.xml.flat",
+        "source": "gbc.sa.warehouse.app-main-52:/drawable/ic_settings.xml"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-debug-50:/layout_fragment_home.xml.flat",
+        "source": "gbc.sa.warehouse.app-main-52:/layout/fragment_home.xml"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-debug-50:/mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "gbc.sa.warehouse.app-main-52:/mipmap-xhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-debug-50:/drawable_login_bg_gradient_hero.xml.flat",
+        "source": "gbc.sa.warehouse.app-main-52:/drawable/login_bg_gradient_hero.xml"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-debug-50:/drawable_progress_ring_animated.xml.flat",
+        "source": "gbc.sa.warehouse.app-main-52:/drawable/progress_ring_animated.xml"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-debug-50:/layout_sign_out.xml.flat",
+        "source": "gbc.sa.warehouse.app-main-52:/layout/sign_out.xml"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-debug-50:/font_nunito_medium.ttf.flat",
+        "source": "gbc.sa.warehouse.app-main-52:/font/nunito_medium.ttf"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-debug-50:/font_nunito_regular.ttf.flat",
+        "source": "gbc.sa.warehouse.app-main-52:/font/nunito_regular.ttf"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-debug-50:/drawable_bg_role_card_unselected.xml.flat",
+        "source": "gbc.sa.warehouse.app-main-52:/drawable/bg_role_card_unselected.xml"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-debug-50:/drawable_icon_bg_green.xml.flat",
+        "source": "gbc.sa.warehouse.app-main-52:/drawable/icon_bg_green.xml"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-debug-50:/mipmap-xhdpi_ic_launcher_foreground.webp.flat",
+        "source": "gbc.sa.warehouse.app-main-52:/mipmap-xhdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-debug-50:/drawable_screenshot.jpeg.flat",
+        "source": "gbc.sa.warehouse.app-main-52:/drawable/screenshot.jpeg"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-debug-50:/drawable_ic_route.png.flat",
+        "source": "gbc.sa.warehouse.app-main-52:/drawable/ic_route.png"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-debug-50:/font_nunito_semi_bold.ttf.flat",
+        "source": "gbc.sa.warehouse.app-main-52:/font/nunito_semi_bold.ttf"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-debug-50:/drawable_ic_lock.xml.flat",
+        "source": "gbc.sa.warehouse.app-main-52:/drawable/ic_lock.xml"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-debug-50:/mipmap-xxhdpi_ic_launcher.webp.flat",
+        "source": "gbc.sa.warehouse.app-main-52:/mipmap-xxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-debug-50:/mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "gbc.sa.warehouse.app-main-52:/mipmap-xxxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-debug-50:/layout_odometer_popup.xml.flat",
+        "source": "gbc.sa.warehouse.app-main-52:/layout/odometer_popup.xml"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-debug-50:/layout_row_load_order.xml.flat",
+        "source": "gbc.sa.warehouse.app-main-52:/layout/row_load_order.xml"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-debug-50:/drawable_ic_shopkeeper.xml.flat",
+        "source": "gbc.sa.warehouse.app-main-52:/drawable/ic_shopkeeper.xml"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-debug-50:/drawable_icon_bg_blue.xml.flat",
+        "source": "gbc.sa.warehouse.app-main-52:/drawable/icon_bg_blue.xml"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-debug-50:/layout_dialog_choose_language.xml.flat",
+        "source": "gbc.sa.warehouse.app-main-52:/layout/dialog_choose_language.xml"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-debug-50:/drawable_bg_badge_teal.xml.flat",
+        "source": "gbc.sa.warehouse.app-main-52:/drawable/bg_badge_teal.xml"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-debug-50:/xml_file_paths.xml.flat",
+        "source": "gbc.sa.warehouse.app-main-52:/xml/file_paths.xml"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-debug-50:/mipmap-xhdpi_ic_launcher_round.webp.flat",
+        "source": "gbc.sa.warehouse.app-main-52:/mipmap-xhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-debug-50:/drawable_avatar_bg.xml.flat",
+        "source": "gbc.sa.warehouse.app-main-52:/drawable/avatar_bg.xml"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-debug-50:/layout_activity_splash.xml.flat",
+        "source": "gbc.sa.warehouse.app-main-52:/layout/activity_splash.xml"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-debug-50:/mipmap-hdpi_ic_launcher_foreground.webp.flat",
+        "source": "gbc.sa.warehouse.app-main-52:/mipmap-hdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-debug-50:/drawable_icon_bg_purple.xml.flat",
+        "source": "gbc.sa.warehouse.app-main-52:/drawable/icon_bg_purple.xml"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-debug-50:/drawable_ic_location_pin.xml.flat",
+        "source": "gbc.sa.warehouse.app-main-52:/drawable/ic_location_pin.xml"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-debug-50:/drawable_bg_cancel_button.xml.flat",
+        "source": "gbc.sa.warehouse.app-main-52:/drawable/bg_cancel_button.xml"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-debug-50:/drawable_ic_print.xml.flat",
+        "source": "gbc.sa.warehouse.app-main-52:/drawable/ic_print.xml"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-debug-50:/drawable_ic_gas_cylinder.xml.flat",
+        "source": "gbc.sa.warehouse.app-main-52:/drawable/ic_gas_cylinder.xml"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-debug-50:/drawable_bg_kpi_gradient.xml.flat",
+        "source": "gbc.sa.warehouse.app-main-52:/drawable/bg_kpi_gradient.xml"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-debug-50:/layout_row_forklift_item.xml.flat",
+        "source": "gbc.sa.warehouse.app-main-52:/layout/row_forklift_item.xml"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-debug-50:/drawable_bottom_nav_item_bg.xml.flat",
+        "source": "gbc.sa.warehouse.app-main-52:/drawable/bottom_nav_item_bg.xml"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-debug-50:/drawable_icon_bg_teal.xml.flat",
+        "source": "gbc.sa.warehouse.app-main-52:/drawable/icon_bg_teal.xml"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-debug-50:/layout_fragment_issuance_success.xml.flat",
+        "source": "gbc.sa.warehouse.app-main-52:/layout/fragment_issuance_success.xml"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-debug-50:/drawable_ic_translate.xml.flat",
+        "source": "gbc.sa.warehouse.app-main-52:/drawable/ic_translate.xml"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-debug-50:/mipmap-mdpi_ic_launcher.webp.flat",
+        "source": "gbc.sa.warehouse.app-main-52:/mipmap-mdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-debug-50:/layout_activity_select_role.xml.flat",
+        "source": "gbc.sa.warehouse.app-main-52:/layout/activity_select_role.xml"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-debug-50:/drawable_ic_info.xml.flat",
+        "source": "gbc.sa.warehouse.app-main-52:/drawable/ic_info.xml"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-debug-50:/drawable_bg_loader_bar.xml.flat",
+        "source": "gbc.sa.warehouse.app-main-52:/drawable/bg_loader_bar.xml"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-debug-50:/drawable_bottom_nav_icon_tint.xml.flat",
+        "source": "gbc.sa.warehouse.app-main-52:/drawable/bottom_nav_icon_tint.xml"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-debug-50:/drawable_ic_launcher_background.xml.flat",
+        "source": "gbc.sa.warehouse.app-main-52:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-debug-50:/drawable_ic_fuel_pump.xml.flat",
+        "source": "gbc.sa.warehouse.app-main-52:/drawable/ic_fuel_pump.xml"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-debug-50:/mipmap-xxhdpi_ic_launcher_foreground.webp.flat",
+        "source": "gbc.sa.warehouse.app-main-52:/mipmap-xxhdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-debug-50:/drawable_ic_camera.xml.flat",
+        "source": "gbc.sa.warehouse.app-main-52:/drawable/ic_camera.xml"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-debug-50:/drawable_ic_office.xml.flat",
+        "source": "gbc.sa.warehouse.app-main-52:/drawable/ic_office.xml"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-debug-50:/drawable_ic_trending_up.xml.flat",
+        "source": "gbc.sa.warehouse.app-main-52:/drawable/ic_trending_up.xml"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-debug-50:/mipmap-xxxhdpi_ic_launcher_round.webp.flat",
+        "source": "gbc.sa.warehouse.app-main-52:/mipmap-xxxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-debug-50:/mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "gbc.sa.warehouse.app-main-52:/mipmap-hdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-debug-50:/drawable_search_bg.xml.flat",
+        "source": "gbc.sa.warehouse.app-main-52:/drawable/search_bg.xml"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-debug-50:/drawable_ic_visibility_off.xml.flat",
+        "source": "gbc.sa.warehouse.app-main-52:/drawable/ic_visibility_off.xml"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-debug-50:/drawable_card_bg.xml.flat",
+        "source": "gbc.sa.warehouse.app-main-52:/drawable/card_bg.xml"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-debug-50:/drawable_logout_btn_bg.xml.flat",
+        "source": "gbc.sa.warehouse.app-main-52:/drawable/logout_btn_bg.xml"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-debug-50:/drawable_bg_fuel_card_unselected.xml.flat",
+        "source": "gbc.sa.warehouse.app-main-52:/drawable/bg_fuel_card_unselected.xml"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-debug-50:/drawable_profile_badge_bg.xml.flat",
+        "source": "gbc.sa.warehouse.app-main-52:/drawable/profile_badge_bg.xml"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-debug-50:/layout_activity_forklift.xml.flat",
+        "source": "gbc.sa.warehouse.app-main-52:/layout/activity_forklift.xml"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-debug-50:/layout_row_route_summery.xml.flat",
+        "source": "gbc.sa.warehouse.app-main-52:/layout/row_route_summery.xml"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-debug-50:/drawable_edit_text_bg.xml.flat",
+        "source": "gbc.sa.warehouse.app-main-52:/drawable/edit_text_bg.xml"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-debug-50:/drawable_ic_arrow_right.xml.flat",
+        "source": "gbc.sa.warehouse.app-main-52:/drawable/ic_arrow_right.xml"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-debug-50:/layout_fragment_load_order.xml.flat",
+        "source": "gbc.sa.warehouse.app-main-52:/layout/fragment_load_order.xml"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-debug-50:/font_nunito_extra_bold.ttf.flat",
+        "source": "gbc.sa.warehouse.app-main-52:/font/nunito_extra_bold.ttf"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-debug-50:/drawable_ic_notification.xml.flat",
+        "source": "gbc.sa.warehouse.app-main-52:/drawable/ic_notification.xml"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-debug-50:/drawable_bg_fuel_card_selected.xml.flat",
+        "source": "gbc.sa.warehouse.app-main-52:/drawable/bg_fuel_card_selected.xml"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-debug-50:/drawable_circle_stroke_white_08.xml.flat",
+        "source": "gbc.sa.warehouse.app-main-52:/drawable/circle_stroke_white_08.xml"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-debug-50:/drawable_circle_purple.xml.flat",
+        "source": "gbc.sa.warehouse.app-main-52:/drawable/circle_purple.xml"
+    },
+    {
+        "merged": "gbc.sa.warehouse.app-debug-50:/drawable_bg_badge_red.xml.flat",
+        "source": "gbc.sa.warehouse.app-main-52:/drawable/bg_badge_red.xml"
+    }
+]

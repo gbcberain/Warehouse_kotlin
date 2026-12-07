@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/card_forklift_item"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginHorizontal="@dimen/_14sdp"
+    android:layout_marginVertical="@dimen/_6sdp"
+    android:background="@drawable/bg_role_card_unselected"
+    android:clickable="true"
+    android:elevation="2dp"
+    android:focusable="true"
+    android:foreground="?attr/selectableItemBackground"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:padding="@dimen/_12sdp">
+
+    <!-- Forklift Icon Box -->
+    <androidx.cardview.widget.CardView
+        android:layout_width="@dimen/_44sdp"
+        android:layout_height="@dimen/_44sdp"
+        app:cardBackgroundColor="@color/chip_teal_bg"
+        app:cardCornerRadius="@dimen/_12sdp"
+        app:cardElevation="0dp">
+
+        <ImageView
+            android:layout_width="@dimen/_24sdp"
+            android:layout_height="@dimen/_24sdp"
+            android:layout_gravity="center"
+            android:src="@drawable/ic_forklift"
+            app:tint="@color/primaryColorDark" />
+
+    </androidx.cardview.widget.CardView>
+
+    <!-- Details Column -->
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/_12sdp"
+        android:layout_marginEnd="@dimen/_8sdp"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <!-- Row: Equipment Number + Storage Location (Lgort) Badge -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <gbc.sa.warehouse.helper.CustomTextViewBold
+                android:id="@+id/tv_equipment_number"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/nunito_extra_bold"
+                android:textColor="@color/text_primary"
+                android:textSize="@dimen/_13sdp"
+                tools:text="FP0014" />
+
+            <TextView
+                android:id="@+id/tv_lgort"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/_6sdp"
+                android:background="@drawable/bg_badge_teal"
+                android:fontFamily="@font/nunito_semi_bold"
+                android:paddingHorizontal="@dimen/_6sdp"
+                android:paddingVertical="@dimen/_2sdp"
+                android:textColor="@color/primaryColorDark"
+                android:textSize="@dimen/_8sdp"
+                tools:text="ABHA" />
+
+        </LinearLayout>
+
+        <!-- Chassis Number -->
+        <gbc.sa.warehouse.helper.CustomTextView
+            android:id="@+id/tv_chasis"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/_2sdp"
+            android:fontFamily="@font/nunito_medium"
+            android:singleLine="true"
+            android:textColor="@color/text_secondary"
+            android:textSize="@dimen/_10sdp"
+            tools:text="Chassis: 308FG25-41738" />
+
+        <!-- License Plate -->
+        <gbc.sa.warehouse.helper.CustomTextView
+            android:id="@+id/tv_license_plate"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/_2sdp"
+            android:fontFamily="@font/nunito_regular"
+            android:singleLine="true"
+            android:textColor="@color/text_hint"
+            android:textSize="@dimen/_9sdp"
+            tools:text="Plate: FP0014" />
+
+    </LinearLayout>
+
+    <!-- Arrow Right -->
+    <ImageView
+        android:id="@+id/img_arrow"
+        android:layout_width="@dimen/_18sdp"
+        android:layout_height="@dimen/_18sdp"
+        android:src="@drawable/ic_arrow_right"
+        app:tint="@color/text_hint" />
+
+</LinearLayout>

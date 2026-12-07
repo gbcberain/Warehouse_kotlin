@@ -1,0 +1,646 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:ns1="http://schemas.android.com/tools">
+    <color name="accept">#00C39E</color>
+    <color name="back_arrow_bg">#F5F7F9</color>
+    <color name="bg_screen">#F0F4F5</color>
+    <color name="bg_surface">#F0F4F5</color>
+    <color name="bg_surface2">#E8EFF0</color>
+    <color name="bg_white">#F8F8F8</color>
+    <color name="black">#FF000000</color>
+    <color name="black_alpha">#A90A0A0B</color>
+    <color name="black_alpha_1">#800A0A0B</color>
+    <color name="black_alpha_2">#080A0A0B</color>
+    <color name="black_gray">#151515</color>
+    <color name="blue">#2196F3</color>
+    <color name="blue_light_bg">#DBEAFE</color>
+    <color name="border">#E9D8F4</color>
+    <color name="buttoncolor">#06A899</color>
+    <color name="cancelcolor">#E84C3D</color>
+    <color name="chip_green_bg">#DCFCE7</color>
+    <color name="chip_orange_bg">#FEF3C7</color>
+    <color name="chip_purple_bg">#F3E8F7</color>
+    <color name="chip_red_bg">#FEE2E2</color>
+    <color name="chip_teal_bg">#E0F7F5</color>
+    <color name="circle">#753691</color>
+    <color name="click_color">#808080</color>
+    <color name="color7b2d8b">#307b2d8b</color>
+    <color name="colorF4F2F9">#F4F2F9</color>
+    <color name="color_1">#82C7F0</color>
+    <color name="color_1_5">#83ECE5</color>
+    <color name="color_2">#FFB8AA</color>
+    <color name="color_2_5">#FFD9AA</color>
+    <color name="color_blue">#2563EB</color>
+    <color name="color_error">#DC2626</color>
+    <color name="color_success">#16A34A</color>
+    <color name="color_warning">#D97706</color>
+    <color name="dark_blue">#0873C8</color>
+    <color name="darker_gray">#787878</color>
+    <color name="dashboard_color">#ECE6C8</color>
+    <color name="divider">#E5E7EB</color>
+    <color name="edit_bg">#F7F2FC</color>
+    <color name="edittext_bg">#F7F8FC</color>
+    <color name="errorColor">#DC2626</color>
+    <color name="gray">#F5F5F7</color>
+    <color name="gray_1">#C4C4C4</color>
+    <color name="gray_3">#F8F8F8</color>
+    <color name="gray_alpha">#1A787878</color>
+    <color name="gray_light_dark">#C5C5C5</color>
+    <color name="gray_light_dark_1">#BABABA</color>
+    <color name="gray_terms">#7A7A7A</color>
+    <color name="green">#17C300</color>
+    <color name="green_alpha">#1A0BF6BE</color>
+    <color name="green_dark">#1C9A00</color>
+    <color name="green_light_bg">#DCFCE7</color>
+    <color name="ic_launcher_background">#FFFFFF</color>
+    <color name="image_tint">#8196B2</color>
+    <color name="light_gray">#E8E8E8</color>
+    <color name="light_transparent">#80ffffff</color>
+    <color name="off_white">#FDFDFD</color>
+    <color name="on_surface">#1A1A2E</color>
+    <color name="orange">#FF6937</color>
+    <color name="orange_alpha">#1AFF5900</color>
+    <color name="orange_dark">#FF5100</color>
+    <color name="orange_light">#FD8056</color>
+    <color name="orange_light_bg">#FEF3C7</color>
+    <color name="palette10">#F8C471</color>
+    <color name="pending">#FF952A</color>
+    <color name="primary">#6E278D</color>
+    <color name="primaryColor">#7b2d8b</color>
+    <color name="primaryColorDark">#007A73</color>
+    <color name="primaryColorLight">#00C4B4</color>
+    <color name="purple">#E12023</color>
+    <color name="purpleColor">#782C9A</color>
+    <color name="purpleColorDark">#5A1F67</color>
+    <color name="purpleColorLight">#9C45AE</color>
+    <color name="purple_200">#E12023</color>
+    <color name="purple_500">#E12023</color>
+    <color name="purple_700">#E12023</color>
+    <color name="purple_alpha">#1A911EDA</color>
+    <color name="purple_dark">#E12023</color>
+    <color name="purple_light_bg">#F3E8F7</color>
+    <color name="red">#FF363B</color>
+    <color name="red_alpha">#1AEE4957</color>
+    <color name="red_dark">#EE4957</color>
+    <color name="reject">#EE4957</color>
+    <color name="screenBgColor">#F8F5FD</color>
+    <color name="secondaryColor">#71aab8</color>
+    <color name="selected_gry">#F5F5F7</color>
+    <color name="sky">#ECF2FF</color>
+    <color name="successColor">#16A34A</color>
+    <color name="teal_200">#E12023</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="teal_light_bg">#E0F7F5</color>
+    <color name="text_color">#B5BBCD</color>
+    <color name="text_hint">#9CA3AF</color>
+    <color name="text_primary">#1A1A2E</color>
+    <color name="text_secondary">#6B7280</color>
+    <color name="theme_color_1">#E12023</color>
+    <color name="theme_color_1_alpha">#33969A4D</color>
+    <color name="theme_color_2">#4D3531</color>
+    <color name="theme_color_2_alpha">#33FF952A</color>
+    <color name="theme_color_3">#E3F0FF</color>
+    <color name="theme_color_4">#E12023</color>
+    <color name="transparent">#00000000</color>
+    <color name="view_color">#F1F1F1</color>
+    <color name="warningColor">#D97706</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="white_alpha_50">#80FFFFFF</color>
+    <string name="active_forklifts_count">Active Forklifts (%1$d)</string>
+    <string name="alert">Alert</string>
+    <string name="api_fail">API fail!</string>
+    <string name="app_name">Warehouse</string>
+    <string name="apply">Apply</string>
+    <string name="attempted_issuance_details">Attempted Issuance Details</string>
+    <string name="back_to_forklift_fleet">Back to Forklift Fleet</string>
+    <string name="blank_response">Blank Response!</string>
+    <string name="btn_post">✓ POST</string>
+    <string name="btn_reprint">⟳ REPRINT</string>
+    <string name="camera_permission_required">Camera permission is required to capture hour-meter photo</string>
+    <string name="cancel">Cancel</string>
+    <string name="capture_photo_label">Capture Photo of Hour-Meter Reading</string>
+    <string name="change">Change</string>
+    <string name="chassis_format">Chassis: %1$s</string>
+    <string name="choose_language">Choose Language</string>
+    <string name="choose_language_desc">Please select your preferred language</string>
+    <string name="col_description">DESCRIPTION</string>
+    <string name="col_item">ITEM</string>
+    <string name="col_new_order">NEW ORDER</string>
+    <string name="col_total">TOTAL</string>
+    <string name="col_van_stock">VAN STOCK</string>
+    <string name="com.google.firebase.crashlytics.mapping_file_id" ns1:ignore="UnusedResources,TypographyDashes" translatable="false">00000000000000000000000000000000</string>
+    <string name="com.google.firebase.crashlytics.version_control_info">""</string>
+    <string name="confirm">Confirm</string>
+    <string name="confirm_post_load">Are you sure you want to post load?</string>
+    <string name="continue_as_forklift">Continue as Forklift</string>
+    <string name="continue_as_shopkeeper">Continue as Shopkeeper</string>
+    <string name="continue_to_login">Continue to Login</string>
+    <string name="credit_format">Credit: %1$s</string>
+    <string name="current_attempted">Current (Attempted)</string>
+    <string name="current_hour_meter_reading">Current Forklift Hour-Meter Reading</string>
+    <string name="current_odometer_label">Current Odometer:</string>
+    <string name="current_recorded">Current (Recorded)</string>
+    <string name="cylinder">Cylinder</string>
+    <string name="default_active_forklifts">Active Forklifts (0)</string>
+    <string name="default_app_version">Production : v.201126</string>
+    <string name="default_storage_loc">Storage Loc: 1101</string>
+    <string name="diesel">Diesel</string>
+    <string name="dont_print">Don\'t Print</string>
+    <string name="editing_disabled">Editing is disabled</string>
+    <string name="editing_enabled">Editing is enabled</string>
+    <string name="editing_item_format">Editing: %1$s</string>
+    <string name="elapsed_hours_format">+%1$s hrs</string>
+    <string name="enter_cylinders_issued">Number of Cylinders Issued (Units)</string>
+    <string name="enter_diesel_quantity">Enter Diesel Fuel Quantity (Liters)</string>
+    <string name="enter_sales_office_id">Enter Sales office Id</string>
+    <string name="error_enter_current_odometer">Please enter Current Odometer</string>
+    <string name="error_enter_hour_meter">Please enter current hour-meter reading</string>
+    <string name="error_enter_password">Enter Password</string>
+    <string name="error_enter_quantity">Please enter quantity</string>
+    <string name="error_enter_sales_office">Enter Sales Office</string>
+    <string name="error_enter_sap_user_id">Enter SAP User ID</string>
+    <string name="error_login_credentials">Login failed. Please check user credentials!</string>
+    <string name="error_no_route">No route retrieved. Please check the sales office ID!</string>
+    <string name="error_number_only_no_decimal">Number only, decimal not allowed</string>
+    <string name="error_odometer_greater_prev">Current Odometer should be greater than previous Odometer</string>
+    <string name="error_odometer_max_limit">You cannot enter Odometer more than 1000KM</string>
+    <string name="error_opening_camera">Error opening camera: %1$s</string>
+    <string name="error_quantity_greater_zero">Quantity must be greater than zero</string>
+    <string name="error_reading_exceed_max">Reading cannot exceed %1$d hrs (maximum +6 hrs allowed)</string>
+    <string name="error_reading_less_than_base">Reading cannot be less than previous reading (%1$d hrs)</string>
+    <string name="failed_to_load_forklifts">Failed to load forklifts</string>
+    <string name="failed_to_submit_issuance">Failed to submit issuance</string>
+    <string name="forklift_fleet">Forklift Fleet</string>
+    <string name="fuel_issued">Fuel Issued</string>
+    <string name="fuel_meter_issuance">Fuel &amp; Meter Issuance</string>
+    <string name="gcm_defaultSenderId" translatable="false">1031583762013</string>
+    <string name="google_api_key" translatable="false">AIzaSyDAxmcKBiZEJo9XKp_xf9RjHbnvqJxHAw8</string>
+    <string name="google_app_id" translatable="false">1:1031583762013:android:346abc6ad3e07cfe2bafb4</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyDAxmcKBiZEJo9XKp_xf9RjHbnvqJxHAw8</string>
+    <string name="google_storage_bucket" translatable="false">berain-pre-seller.firebasestorage.app</string>
+    <string name="grand_total">GRAND TOTAL</string>
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="hint_enter_odometer">Enter Odometer</string>
+    <string name="hint_hour_meter">Enter current engine hours (e.g. 10)</string>
+    <string name="hint_password">••••••••</string>
+    <string name="hint_quantity_cylinder">e.g. 1, 2, 3...</string>
+    <string name="hint_quantity_diesel">e.g. 10.0, 20.0...</string>
+    <string name="hint_sap_user_id">WH ADMIN 01</string>
+    <string name="hint_search_forklift">Search forklift ID, model, or chassis...</string>
+    <string name="hint_search_salesman">Search salesman or vehicle...</string>
+    <string name="hour_meter_reading">Hour-Meter Reading</string>
+    <string name="hours">Hours</string>
+    <string name="hours_value_format">%1$s hrs</string>
+    <string name="issuance_failed">Issuance Failed</string>
+    <string name="issuance_failed_desc">Failed to submit issuance to SAP system. Please review details and try again.</string>
+    <string name="issuance_submitted_success">Issuance submitted successfully!</string>
+    <string name="issuance_success_desc">Fuel issuance and meter reading recorded</string>
+    <string name="issuance_successful">Issuance Successful!</string>
+    <string name="issuance_summary">Issuance Summary</string>
+    <string name="language_arabic">العربية (Arabic)</string>
+    <string name="language_changed_toast">Language changed successfully</string>
+    <string name="language_english">English</string>
+    <string name="last_hours_badge">Last: %1$d hrs</string>
+    <string name="last_odometer_label">Last Odometer:</string>
+    <string name="liters">Liters</string>
+    <string name="load_order">Load Order</string>
+    <string name="load_post_success">Load Post successfully!</string>
+    <string name="loading">Loading</string>
+    <string name="login_button">Login to Warehouse</string>
+    <string name="login_failed">Login Failed</string>
+    <string name="login_success">Login Success</string>
+    <string name="meter_photo_attached">Meter Photo Attached</string>
+    <string name="meter_reading_hint_default">Must be equal to or greater than previous reading (1,420.5 hrs)</string>
+    <string name="meter_reading_range_hint">Reading must be between %1$d and %2$d hrs (max +6 hrs allowed)</string>
+    <string name="network_error_retry">Network error. Please try again.</string>
+    <string name="network_not_available">Network not available. Please check your connection!</string>
+    <string name="no">No</string>
+    <string name="no_forklifts_retrieved">No forklifts retrieved</string>
+    <string name="no_load_found_alert">No Load Found!</string>
+    <string name="no_load_found_desc">There is no load order assigned to this salesman for today\'s route.</string>
+    <string name="no_load_found_title">No Load Found</string>
+    <string name="ok">OK</string>
+    <string name="ok_got_it">OK, Got it</string>
+    <string name="order_number_format">Order #%1$s</string>
+    <string name="photo_proof_desc">Photo proof of current gauge display</string>
+    <string name="physical_gauge_verified">Physical Gauge Verified</string>
+    <string name="plate_chassis_format">Plate: %1$s • Chassis: %2$s</string>
+    <string name="plate_format">Plate: %1$s</string>
+    <string name="please_wait">Please Wait ...</string>
+    <string name="previous">Previous</string>
+    <string name="print">Print</string>
+    <string name="project_id" translatable="false">berain-pre-seller</string>
+    <string name="quantity_in_liters">Quantity in liters</string>
+    <string name="quantity_in_units">Quantity in units</string>
+    <string name="quantity_value_format">%1$s %2$s</string>
+    <string name="retake">Retake</string>
+    <string name="role_forklift">Forklift</string>
+    <string name="role_forklift_desc">Handle pallet movement, vehicle loading, buffer sets and staging</string>
+    <string name="role_shopkeeper">Shopkeeper</string>
+    <string name="role_shopkeeper_desc">Manage orders, routes, stock allocations and delivery summaries</string>
+    <string name="route_summary">Route Summary</string>
+    <string name="sales_office_label">SALES OFFICE</string>
+    <string name="sap_password_label">SAP Password</string>
+    <string name="sap_user_id_label">SAP User ID</string>
+    <string name="select_fuel_type">Select Fuel Type</string>
+    <string name="select_role_subtitle">Choose your profile to proceed with warehouse operations</string>
+    <string name="select_role_title">Select Your Role</string>
+    <string name="sign_in_to_continue">Sign in to your account to continue</string>
+    <string name="sign_out_desc">You\'ll be returned to the login screen. Any unsaved changes will be lost.</string>
+    <string name="sign_out_title">Sign Out?</string>
+    <string name="signin_forklift_subtitle">Sign in to your Forklift account to continue</string>
+    <string name="signin_shopkeeper_subtitle">Sign in to your Shopkeeper account to continue</string>
+    <string name="something_went_wrong">Something went wrong</string>
+    <string name="splash_tagline">Pure · Trusted · Delivered</string>
+    <string name="storage_location">Storage Location</string>
+    <string name="storage_location_prefix">Storage Loc: %1$s</string>
+    <string name="store">Store</string>
+    <string name="submit_issuance">Submit Issuance</string>
+    <string name="tap_to_capture_photo">Tap to Capture Hour-Meter Photo</string>
+    <string name="total_carton">TOTAL CARTON</string>
+    <string name="total_shrink">TOTAL SHRINK</string>
+    <string name="transaction_summary">Transaction Summary</string>
+    <string name="try_again">Try Again</string>
+    <string name="units">Units</string>
+    <string name="vehicle_format">🚚 %1$s</string>
+    <string name="vehicle_no_label">Vehicle No:</string>
+    <string name="welcome_back">Welcome Back</string>
+    <string name="yes">Yes</string>
+    <string name="yes_sign_out">Yes, Sign Out</string>
+    <style name="Base.Theme.Warehouse" parent="Theme.AppCompat.Light.NoActionBar">
+        
+        
+        <item name="colorPrimary">@color/primaryColor</item>
+        <item name="colorPrimaryDark">@color/primaryColor</item>
+        <item name="colorAccent">@color/primaryColor</item>
+        <item name="colorSurface">@color/primaryColor</item>
+        <item name="android:statusBarColor">@color/primaryColor</item>
+        <item name="colorOnPrimary">@color/primaryColor</item>
+        <item name="colorOnSecondary">@color/primaryColor</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+    <style name="CustomTextInputLayout" parent="Widget.MaterialComponents.TextInputLayout.OutlinedBox.Dense">
+        <item name="boxStrokeColor">@android:color/white</item>
+        <item name="badgeTextColor">@android:color/white</item>
+        <item name="expandedTitleTextColor">@android:color/white</item>
+    </style>
+    <style name="Edittext">
+        <item name="android:background">@null</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:layout_gravity">center_vertical</item>
+        <item name="android:textSize">@dimen/_9sdp</item>
+    </style>
+    <style name="EdittextMobileNumber">
+        <item name="android:background">@null</item>
+        <item name="android:textColor">@color/black</item>
+        <item name="android:layout_gravity">center_vertical</item>
+        <item name="android:textSize">@dimen/_14sdp</item>
+    </style>
+    <style name="EdittextTheamOtp">
+        <item name="android:maxLines">1</item>
+        <item name="android:layout_marginBottom">@dimen/_5sdp</item>
+        <item name="android:paddingTop">@dimen/_10sdp</item>
+        <item name="android:paddingBottom">@dimen/_10sdp</item>
+        <item name="android:textSize">@dimen/_18sdp</item>
+        <item name="android:textColor">@color/black</item>
+    </style>
+    <style name="MenuIconBg_Base">
+        <item name="android:layout_width">@dimen/_38sdp</item>
+        <item name="android:layout_height">@dimen/_38sdp</item>
+        <item name="android:gravity">center</item>
+        <item name="android:orientation">horizontal</item>
+    </style>
+    <style name="MenuIconBg_Blue" parent="MenuIconBg_Base">
+        <item name="android:background">@drawable/icon_bg_blue</item>
+    </style>
+    <style name="MenuIconBg_Purple" parent="MenuIconBg_Base">
+        <item name="android:background">@drawable/icon_bg_purple</item>
+    </style>
+    <style name="MenuIconBg_Teal" parent="MenuIconBg_Base">
+        <item name="android:background">@drawable/icon_bg_teal</item>
+    </style>
+    <style name="MenuItemStyle">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:orientation">horizontal</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:padding">@dimen/_14sdp</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+        <item name="android:background">?attr/selectableItemBackground</item>
+    </style>
+    <style name="NoIndicator" parent="@style/Widget.Material3.BottomNavigationView.ActiveIndicator">
+        <item name="android:color">@android:color/transparent</item>
+        <item name="shapeAppearance">@style/ShapeAppearance.Material3.Corner.Full</item>
+        <item name="android:width">0dp</item>
+        <item name="android:height">0dp</item>
+    </style>
+    <style name="RoundedCornersDialog" parent="@style/Theme.MaterialComponents.Dialog">
+        <item name="dialogCornerRadius">@dimen/_8sdp</item>
+    </style>
+    <style name="Theme.Warehouse" parent="Base.Theme.Warehouse"/>
+    <style name="black_10">
+        <item name="android:textColor">@color/black</item>
+        <item name="android:textSize">@dimen/_10sdp</item>
+    </style>
+    <style name="black_11">
+        <item name="android:textColor">@color/black</item>
+        <item name="android:textSize">@dimen/_11sdp</item>
+    </style>
+    <style name="black_12">
+        <item name="android:textColor">@color/black</item>
+        <item name="android:textSize">@dimen/_12sdp</item>
+    </style>
+    <style name="black_13">
+        <item name="android:textColor">@color/black</item>
+        <item name="android:textSize">@dimen/_13sdp</item>
+    </style>
+    <style name="black_14">
+        <item name="android:textColor">@color/black</item>
+        <item name="android:textSize">@dimen/_14sdp</item>
+    </style>
+    <style name="black_16">
+        <item name="android:textColor">@color/black</item>
+        <item name="android:textSize">@dimen/_16sdp</item>
+    </style>
+    <style name="black_18">
+        <item name="android:textColor">@color/black</item>
+        <item name="android:textSize">@dimen/_18sdp</item>
+    </style>
+    <style name="black_20">
+        <item name="android:textColor">@color/black</item>
+        <item name="android:textSize">@dimen/_20sdp</item>
+    </style>
+    <style name="black_22">
+        <item name="android:textColor">@color/black</item>
+        <item name="android:textSize">@dimen/_23sdp</item>
+    </style>
+    <style name="black_24">
+        <item name="android:textColor">@color/black</item>
+        <item name="android:textSize">@dimen/_24sdp</item>
+    </style>
+    <style name="black_26">
+        <item name="android:textColor">@color/black</item>
+        <item name="android:textSize">@dimen/_26sdp</item>
+    </style>
+    <style name="black_5">
+        <item name="android:textColor">@color/black</item>
+        <item name="android:textSize">@dimen/_5sdp</item>
+    </style>
+    <style name="black_6">
+        <item name="android:textColor">@color/black</item>
+        <item name="android:textSize">@dimen/_6sdp</item>
+    </style>
+    <style name="black_7">
+        <item name="android:textColor">@color/black</item>
+        <item name="android:textSize">@dimen/_7sdp</item>
+    </style>
+    <style name="black_8">
+        <item name="android:textColor">@color/black</item>
+        <item name="android:textSize">@dimen/_8sdp</item>
+    </style>
+    <style name="black_9">
+        <item name="android:textColor">@color/black</item>
+        <item name="android:textSize">@dimen/_9sdp</item>
+    </style>
+    <style name="gray_10">
+        <item name="android:textColor">@color/darker_gray</item>
+        <item name="android:textSize">@dimen/_10sdp</item>
+    </style>
+    <style name="gray_11">
+        <item name="android:textColor">@color/darker_gray</item>
+        <item name="android:textSize">@dimen/_11sdp</item>
+    </style>
+    <style name="gray_11.">
+        <item name="android:textColor">@color/gray</item>
+        <item name="android:textSize">@dimen/_11sdp</item>
+    </style>
+    <style name="gray_12">
+        <item name="android:textColor">@color/darker_gray</item>
+        <item name="android:textSize">@dimen/_12sdp</item>
+    </style>
+    <style name="gray_13">
+        <item name="android:textColor">@color/darker_gray</item>
+        <item name="android:textSize">@dimen/_13sdp</item>
+    </style>
+    <style name="gray_14">
+        <item name="android:textColor">@color/darker_gray</item>
+        <item name="android:textSize">@dimen/_14sdp</item>
+    </style>
+    <style name="gray_16">
+        <item name="android:textColor">@color/darker_gray</item>
+        <item name="android:textSize">@dimen/_16sdp</item>
+    </style>
+    <style name="gray_18">
+        <item name="android:textColor">@color/darker_gray</item>
+        <item name="android:textSize">@dimen/_18sdp</item>
+    </style>
+    <style name="gray_20">
+        <item name="android:textColor">@color/darker_gray</item>
+        <item name="android:textSize">@dimen/_20sdp</item>
+    </style>
+    <style name="gray_22">
+        <item name="android:textColor">@color/darker_gray</item>
+        <item name="android:textSize">@dimen/_22sdp</item>
+    </style>
+    <style name="gray_24">
+        <item name="android:textColor">@color/darker_gray</item>
+        <item name="android:textSize">@dimen/_24sdp</item>
+    </style>
+    <style name="gray_26">
+        <item name="android:textColor">@color/darker_gray</item>
+        <item name="android:textSize">@dimen/_26sdp</item>
+    </style>
+    <style name="gray_6">
+        <item name="android:textColor">@color/darker_gray</item>
+        <item name="android:textSize">@dimen/_6sdp</item>
+    </style>
+    <style name="gray_7">
+        <item name="android:textColor">@color/darker_gray</item>
+        <item name="android:textSize">@dimen/_7sdp</item>
+    </style>
+    <style name="gray_8">
+        <item name="android:textColor">@color/darker_gray</item>
+        <item name="android:textSize">@dimen/_8sdp</item>
+    </style>
+    <style name="gray_9">
+        <item name="android:textColor">@color/darker_gray</item>
+        <item name="android:textSize">@dimen/_9sdp</item>
+    </style>
+    <style name="green_18">
+        <item name="android:textColor">@color/green</item>
+        <item name="android:textSize">@dimen/_18sdp</item>
+    </style>
+    <style name="myFullscreenAlertDialogStyle" parent="Theme.AppCompat.Light.NoActionBar">//no
+        actionbar, but status bar exists
+        <item name="android:windowFullscreen">true</item>
+        //remove status bar
+        <item name="android:windowAnimationStyle">@android:style/Animation.Dialog</item>
+        //smooth animation
+        <item name="colorAccent">@color/theme_color_1_alpha</item>
+        //change button text color
+    </style>
+    <style name="red_10">
+        <item name="android:textColor">@color/red</item>
+        <item name="android:textSize">@dimen/_10sdp</item>
+    </style>
+    <style name="red_12">
+        <item name="android:textColor">@color/red</item>
+        <item name="android:textSize">@dimen/_12sdp</item>
+    </style>
+    <style name="red_18">
+        <item name="android:textColor">@color/red</item>
+        <item name="android:textSize">@dimen/_18sdp</item>
+    </style>
+    <style name="red_8">
+        <item name="android:textColor">@color/red</item>
+        <item name="android:textSize">@dimen/_8sdp</item>
+    </style>
+    <style name="red_9">
+        <item name="android:textColor">@color/red</item>
+        <item name="android:textSize">@dimen/_9sdp</item>
+    </style>
+    <style name="theme_10">
+        <item name="android:textColor">@color/theme_color_1</item>
+        <item name="android:textSize">@dimen/_10sdp</item>
+    </style>
+    <style name="theme_11">
+        <item name="android:textColor">@color/theme_color_1</item>
+        <item name="android:textSize">@dimen/_11sdp</item>
+    </style>
+    <style name="theme_12">
+        <item name="android:textColor">@color/theme_color_1</item>
+        <item name="android:textSize">@dimen/_12sdp</item>
+    </style>
+    <style name="theme_13">
+        <item name="android:textColor">@color/theme_color_1</item>
+        <item name="android:textSize">@dimen/_13sdp</item>
+    </style>
+    <style name="theme_14">
+        <item name="android:textColor">@color/theme_color_1</item>
+        <item name="android:textSize">@dimen/_14sdp</item>
+    </style>
+    <style name="theme_16">
+        <item name="android:textColor">@color/theme_color_1</item>
+        <item name="android:textSize">@dimen/_16sdp</item>
+    </style>
+    <style name="theme_18">
+        <item name="android:textColor">@color/theme_color_1</item>
+        <item name="android:textSize">@dimen/_18sdp</item>
+    </style>
+    <style name="theme_20">
+        <item name="android:textColor">@color/theme_color_1</item>
+        <item name="android:textSize">@dimen/_20sdp</item>
+    </style>
+    <style name="theme_22">
+        <item name="android:textColor">@color/theme_color_1</item>
+        <item name="android:textSize">@dimen/_22sdp</item>
+    </style>
+    <style name="theme_24">
+        <item name="android:textColor">@color/theme_color_1</item>
+        <item name="android:textSize">@dimen/_24sdp</item>
+    </style>
+    <style name="theme_26">
+        <item name="android:textColor">@color/theme_color_1</item>
+        <item name="android:textSize">@dimen/_26sdp</item>
+    </style>
+    <style name="theme_2_10">
+        <item name="android:textColor">@color/theme_color_2</item>
+        <item name="android:textSize">@dimen/_10sdp</item>
+    </style>
+    <style name="theme_2_11">
+        <item name="android:textColor">@color/theme_color_2</item>
+        <item name="android:textSize">@dimen/_11sdp</item>
+    </style>
+    <style name="theme_2_12">
+        <item name="android:textColor">@color/theme_color_2</item>
+        <item name="android:textSize">@dimen/_12sdp</item>
+    </style>
+    <style name="theme_2_14">
+        <item name="android:textColor">@color/theme_color_2</item>
+        <item name="android:textSize">@dimen/_14sdp</item>
+    </style>
+    <style name="theme_2_16">
+        <item name="android:textColor">@color/theme_color_2</item>
+        <item name="android:textSize">@dimen/_16sdp</item>
+    </style>
+    <style name="theme_2_18">
+        <item name="android:textColor">@color/theme_color_2</item>
+        <item name="android:textSize">@dimen/_18sdp</item>
+    </style>
+    <style name="theme_2_20">
+        <item name="android:textColor">@color/theme_color_2</item>
+        <item name="android:textSize">@dimen/_20sdp</item>
+    </style>
+    <style name="theme_2_22">
+        <item name="android:textColor">@color/theme_color_2</item>
+        <item name="android:textSize">@dimen/_22sdp</item>
+    </style>
+    <style name="theme_2_24">
+        <item name="android:textColor">@color/theme_color_2</item>
+        <item name="android:textSize">@dimen/_24sdp</item>
+    </style>
+    <style name="theme_2_26">
+        <item name="android:textColor">@color/theme_color_2</item>
+        <item name="android:textSize">@dimen/_26sdp</item>
+    </style>
+    <style name="theme_9">
+        <item name="android:textColor">@color/theme_color_1</item>
+        <item name="android:textSize">@dimen/_9sdp</item>
+    </style>
+    <style name="white_10">
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textSize">@dimen/_10sdp</item>
+    </style>
+    <style name="white_11">
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textSize">@dimen/_11sdp</item>
+    </style>
+    <style name="white_12">
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textSize">@dimen/_12sdp</item>
+    </style>
+    <style name="white_13">
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textSize">@dimen/_13sdp</item>
+    </style>
+    <style name="white_14">
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textSize">@dimen/_14sdp</item>
+    </style>
+    <style name="white_15">
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textSize">@dimen/_15sdp</item>
+    </style>
+    <style name="white_16">
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textSize">@dimen/_16sdp</item>
+    </style>
+    <style name="white_17">
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textSize">@dimen/_17sdp</item>
+    </style>
+    <style name="white_18">
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textSize">@dimen/_18sdp</item>
+    </style>
+    <style name="white_20">
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textSize">@dimen/_20sdp</item>
+    </style>
+    <style name="white_22">
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textSize">@dimen/_22sdp</item>
+    </style>
+    <style name="white_6">
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textSize">@dimen/_6sdp</item>
+    </style>
+    <style name="white_8">
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textSize">@dimen/_8sdp</item>
+    </style>
+    <style name="white_9">
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textSize">@dimen/_9sdp</item>
+    </style>
+</resources>
