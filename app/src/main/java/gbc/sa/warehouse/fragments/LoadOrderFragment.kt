@@ -2,6 +2,7 @@ package gbc.sa.warehouse.fragments
 
 import android.app.Activity
 import android.app.Dialog
+import android.bluetooth.BluetoothAdapter
 import android.content.BroadcastReceiver
 import android.content.Context
 import android.content.Intent
@@ -19,6 +20,7 @@ import android.view.WindowManager
 import android.widget.TextView
 import android.widget.Toast
 import androidx.appcompat.app.AlertDialog
+import androidx.activity.result.contract.ActivityResultContracts
 import androidx.databinding.DataBindingUtil
 import androidx.fragment.app.Fragment
 import androidx.recyclerview.widget.LinearLayoutManager
@@ -36,7 +38,8 @@ import gbc.sa.warehouse.restAPI.App
 import gbc.sa.warehouse.restAPI.ServiceGenerator
 import gbc.sa.warehouse.restAPI.UrlBuilder
 import gbc.sa.warehouse.utils.LoadingSpinner
-import gbc.sa.warehouse.utils.PrinterHelper
+import gbc.sa.warehouse.utils.LoadPrinterController
+import gbc.sa.warehouse.utils.StockPrintTable
 import gbc.sa.warehouse.utils.Settings
 import gbc.sa.warehouse.utils.UtilApp
 import retrofit2.Call
@@ -65,6 +68,17 @@ class LoadOrderFragment : Fragment() {
 
     private var isEdit = false
     private var isPrint = false
+    private var printerController: LoadPrinterController? = null
+    private val printerPermissions = registerForActivityResult(
+        ActivityResultContracts.RequestMultiplePermissions()
+    ) {
+        printerController?.onPermissionsResult(LoadPrinterController.PERMISSIONS)
+    }
+    private val enablePrinterBluetooth = registerForActivityResult(
+        ActivityResultContracts.StartActivityForResult()
+    ) {
+        printerController?.onBluetoothResult(LoadPrinterController.ENABLE)
+    }
 
     private lateinit var progressDialog: LoadingSpinner
 
@@ -557,9 +571,21 @@ class LoadOrderFragment : Fragment() {
         dialog.findViewById<View>(R.id.ll_print).setOnClickListener {
             val jsonArray = createPrintData()
             dialog.dismiss()
-            PrinterHelper(requireContext(), requireActivity()).execute("", jsonArray)
-            Log.d("PrintData", jsonArray.toString())
-            callbackFunction()
+            if (printerController == null) {
+                printerController = LoadPrinterController(
+                    requireActivity(),
+                    { if (_binding != null) callbackFunction() },
+                    object : LoadPrinterController.PermissionRequests {
+                        override fun requestPermissions(permissions: Array<String>) {
+                            printerPermissions.launch(permissions)
+                        }
+                        override fun enableBluetooth() {
+                            enablePrinterBluetooth.launch(Intent(BluetoothAdapter.ACTION_REQUEST_ENABLE))
+                        }
+                    }
+                )
+            }
+            printerController?.start(jsonArray)
         }
 
         dialog.findViewById<View>(R.id.ll_notprint).setOnClickListener {
@@ -601,29 +627,17 @@ class LoadOrderFragment : Fragment() {
             mainArr.put("User", Settings.getString(App.USERNAME) ?: "")
             mainArr.put("IsRePrint", if (isPrint) "yes" else "No")
 
-            val headers = org.json.JSONArray()
-            headers.put("ITEM#")
-            headers.put("Material")
-            headers.put("Description")
-            headers.put("Van Stock ")
-            headers.put("New Qty ")
-            headers.put("UOM ")
-            headers.put("To Load ")
+            val headers = StockPrintTable.headers()
             mainArr.put("HEADERS", headers)
 
             val jData = org.json.JSONArray()
-            var itemNo = 1
             for (item in arrItem) {
-                val data = org.json.JSONArray()
-                data.put(String.format("%04d", itemNo))
-                data.put(item.itemCode ?: "")
-                data.put(item.name ?: "")
-                data.put(item.qtyLeft ?: "0")
-                data.put(item.qty ?: "0")
-                data.put(item.UOM ?: "")
-                data.put(item.qty ?: "0")
+                val data = StockPrintTable.row(
+                    item.itemCode ?: "", item.name ?: "",
+                    item.qtyLeft ?: "0", item.qty ?: "0",
+                    item.qty ?: "0", item.UOM ?: ""
+                )
                 jData.put(data)
-                itemNo++
             }
             mainArr.put("data", jData)
             jDict.put("mainArr", mainArr)
@@ -637,6 +651,8 @@ class LoadOrderFragment : Fragment() {
     }
 
     override fun onDestroyView() {
+        printerController?.close()
+        printerController = null
         super.onDestroyView()
         _binding = null
     }
