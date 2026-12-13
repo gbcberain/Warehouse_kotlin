@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <RadioGroup
+        android:id="@+id/printer_type_group"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+        <RadioButton
+            android:id="@+id/printer_bixolon"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/printer_bixolon" />
+        <RadioButton
+            android:id="@+id/printer_urovo"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/printer_urovo" />
+    </RadioGroup>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:gravity="center"
+        android:text="@string/printer_copy_label"
+        android:textSize="16sp" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:orientation="horizontal">
+        <Button
+            android:id="@+id/printer_copy_minus"
+            android:layout_width="64dp"
+            android:layout_height="48dp"
+            android:contentDescription="@string/printer_copy_decrease"
+            android:text="−" />
+        <TextView
+            android:id="@+id/printer_copy_count"
+            android:layout_width="64dp"
+            android:layout_height="48dp"
+            android:accessibilityLiveRegion="polite"
+            android:gravity="center"
+            android:text="1"
+            android:textSize="22sp" />
+        <Button
+            android:id="@+id/printer_copy_plus"
+            android:layout_width="64dp"
+            android:layout_height="48dp"
+            android:contentDescription="@string/printer_copy_increase"
+            android:text="+" />
+    </LinearLayout>
+</LinearLayout>

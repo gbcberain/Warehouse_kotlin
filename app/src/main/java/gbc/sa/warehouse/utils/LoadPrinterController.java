@@ -16,6 +16,11 @@ import android.graphics.Bitmap;
 import android.os.Build;
 import android.os.Handler;
 import android.os.Looper;
+import android.view.View;
+import android.widget.Button;
+import android.widget.RadioGroup;
+import android.widget.TextView;
+import gbc.sa.warehouse.R;
 import org.json.JSONArray;
 import org.json.JSONObject;
 import java.io.IOException;
@@ -46,6 +51,8 @@ public final class LoadPrinterController {
     private ProgressDialog progress;
     private JSONObject receipt;
     private String type;
+    private int copyCount = PrintCopies.MIN;
+    private AlertDialog selectionDialog;
     private boolean registered, busy, searching;
     private volatile boolean closed;
     private BluetoothDevice pendingBond;
@@ -67,12 +74,41 @@ public final class LoadPrinterController {
             receipt.getJSONArray("data");
         } catch (Exception error) { error("Load summary data is unavailable."); return; }
         busy = true;
-        new AlertDialog.Builder(activity).setTitle("Select printer")
-                .setItems(new String[]{"Bixolon", "Urovo"}, (dialog, index) -> {
-                    type = index == 0 ? "Bixolon" : "Urovo";
-                    prepare();
-                }).setNegativeButton("Cancel", (dialog, which) -> busy = false)
-                .setOnCancelListener(dialog -> busy = false).show();
+        type = null;
+        copyCount = PrintCopies.MIN;
+        PrintCopies copies = new PrintCopies();
+        View content = activity.getLayoutInflater().inflate(R.layout.dialog_printer_selection, null);
+        RadioGroup printers = content.findViewById(R.id.printer_type_group);
+        Button minus = content.findViewById(R.id.printer_copy_minus);
+        Button plus = content.findViewById(R.id.printer_copy_plus);
+        TextView count = content.findViewById(R.id.printer_copy_count);
+        Runnable updateCounter = () -> {
+            count.setText(String.valueOf(copies.get()));
+            minus.setEnabled(copies.get() > PrintCopies.MIN);
+            plus.setEnabled(copies.get() < PrintCopies.MAX);
+        };
+        minus.setOnClickListener(view -> { copies.decrease(); updateCounter.run(); });
+        plus.setOnClickListener(view -> { copies.increase(); updateCounter.run(); });
+        updateCounter.run();
+        selectionDialog = new AlertDialog.Builder(activity).setTitle(R.string.printer_selection_title)
+                .setView(content)
+                .setPositiveButton(R.string.print, null)
+                .setNegativeButton(android.R.string.cancel, (dialog, which) -> cancel())
+                .setOnCancelListener(dialog -> cancel()).create();
+        selectionDialog.show();
+        Button print = selectionDialog.getButton(AlertDialog.BUTTON_POSITIVE);
+        print.setEnabled(false);
+        printers.setOnCheckedChangeListener((group, checked) -> print.setEnabled(
+                checked == R.id.printer_bixolon || checked == R.id.printer_urovo));
+        print.setOnClickListener(view -> {
+            if (closed || !print.isEnabled()) return;
+            print.setEnabled(false);
+            type = printers.getCheckedRadioButtonId() == R.id.printer_bixolon ? "Bixolon" : "Urovo";
+            copyCount = copies.get();
+            selectionDialog.dismiss();
+            selectionDialog = null;
+            prepare();
+        });
     }
 
     private String[] permissions() {
@@ -220,10 +256,12 @@ public final class LoadPrinterController {
     private void print(BluetoothDevice device) {
         final String jobType = type;
         final JSONObject jobReceipt = receipt;
+        final int jobCopies = copyCount;
         worker.execute(() -> {
             List<Bitmap> strips = null;
             boolean completed = false;
             String failureMessage = null;
+            int[] sentCopies = {0};
             try {
                 if (closed) throw new IOException("Printing cancelled");
                 // Both reference devices (SPP-R410 and K419) use four-inch, 832-dot paper.
@@ -237,9 +275,13 @@ public final class LoadPrinterController {
                         if (!urovo.connect(device.getAddress())) throw new IOException("Urovo connection failed");
                         urovoAddress = device.getAddress();
                     }
-                    for (Bitmap strip : strips) {
-                        UrovoBitmapPrinter.print(urovo, strip, () -> closed);
-                    }
+                    final List<Bitmap> pages = strips;
+                    PrintCopies.send(jobCopies, number -> {
+                        showCopyProgress(number, jobCopies);
+                        for (Bitmap strip : pages) UrovoBitmapPrinter.print(urovo, strip, () -> closed);
+                        if (closed) throw new IOException("Printing cancelled");
+                        sentCopies[0]++;
+                    });
                 } else {
                     disconnect();
                     socket = device.createRfcommSocketToServiceRecord(UUID.fromString("00001101-0000-1000-8000-00805F9B34FB"));
@@ -248,19 +290,24 @@ public final class LoadPrinterController {
                     handler.postDelayed(timeout, 20000);
                     try { socket.connect(); } finally { handler.removeCallbacks(timeout); }
                     OutputStream output = socket.getOutputStream();
-                    output.write(new byte[]{27, 64});
-                    for (Bitmap strip : strips) raster(output, strip);
-                    // Advance the final signature strip beyond the print head
-                    // toward the tear bar; line-feed height depends on printer settings.
-                    output.write(new byte[]{27, 74, (byte) 192}); // ESC J: feed 192 dots
-                    output.flush();
-                    if (closed) throw new IOException("Printing cancelled");
+                    final List<Bitmap> pages = strips;
+                    PrintCopies.send(jobCopies, number -> {
+                        if (closed) throw new IOException("Printing cancelled");
+                        showCopyProgress(number, jobCopies);
+                        output.write(new byte[]{27, 64});
+                        for (Bitmap strip : pages) raster(output, strip);
+                        // Feed after every complete receipt, including its signatures.
+                        output.write(new byte[]{27, 74, (byte) 192});
+                        output.flush();
+                        if (closed) throw new IOException("Printing cancelled");
+                        sentCopies[0]++;
+                    });
                 }
                 if (closed) throw new IOException("Printing cancelled");
                 completed = true;
             } catch (Exception failure) {
-                failureMessage = "Could not send the load summary: " + failure.getMessage()
-                        + ". Check the printer before retrying; part of the receipt may have printed.";
+                failureMessage = activity.getString(R.string.printer_copy_error,
+                        sentCopies[0], jobCopies, failure.getMessage());
             } finally {
                 // Both printers may still be consuming their receive buffers.
                 // Urovo retains the same connection across jobs; Bixolon retains
@@ -277,6 +324,13 @@ public final class LoadPrinterController {
                 busy = false;
                 success.run();
             });
+        });
+    }
+
+    private void showCopyProgress(int number, int total) {
+        handler.post(() -> {
+            if (!closed && progress != null)
+                progress.setMessage(activity.getString(R.string.printer_copy_progress, number, total));
         });
     }
 
@@ -310,6 +364,7 @@ public final class LoadPrinterController {
     }
     private void cancel() {
         busy = false;
+        if (selectionDialog != null) { selectionDialog.dismiss(); selectionDialog = null; }
         searching = false;
         handler.removeCallbacks(searchTimeout);
         pendingBond = null;
