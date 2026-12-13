@@ -179,4 +179,10 @@
     <string name="language_arabic">العربية (Arabic)</string>
     <string name="apply">تطبيق</string>
     <string name="language_changed_toast">تم تغيير اللغة بنجاح</string>
+    <string name="printer_selection_title">اختيار الطابعة</string>
+    <string name="printer_copy_label"><u>عدد النسخ (الحد الأدنى ١ – الحد الأقصى ٣)</u></string>
+    <string name="printer_copy_decrease">تقليل عدد النسخ</string>
+    <string name="printer_copy_increase">زيادة عدد النسخ</string>
+    <string name="printer_copy_progress">جارٍ إرسال النسخة %1$d من %2$d…</string>
+    <string name="printer_copy_error">تم إرسال %1$d من أصل %2$d نسخ كاملة. تحقق من الطابعة قبل إعادة المحاولة؛ ربما تمت طباعة جزء من النسخة التالية. %3$s</string>
 </resources>

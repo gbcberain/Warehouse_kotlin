@@ -30,6 +30,7 @@
         android:layout_marginTop="16dp"
         android:gravity="center"
         android:text="@string/printer_copy_label"
+        android:textColor="@color/errorColor"
         android:textSize="16sp" />
 
     <LinearLayout
